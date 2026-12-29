@@ -1,0 +1,62 @@
+:root {
+  --background: #3E1230;
+  --surface: #541C42;
+  --surface-alt: #2E0B23;
+  --text: #FFF9F4;
+  --accent: #3ED598;
+  --on-accent: #22101C;
+  --secondary: #6B2854;
+  --blush: #F1D9E8;
+  --plum-muted: #E8CBDF;
+  --plum-line: #C99BB9;
+  --plum-edge: #8F5E80;
+  --mint-hover: #28C382;
+  --mint-active: #1FA76D;
+  --mint-dim: #2B6250;
+  --danger: #FFB3C4;
+  --line: #C99BB9;
+  --radius: 12px;
+  --font-heading: "Newsreader", Georgia, serif;
+  --font-body: "DM Sans", system-ui, -apple-system, sans-serif;
+}
+html { background-color: #3E1230; color: #FFF9F4; }
+body { background-color: #3E1230; color: #FFF9F4; font-family: "DM Sans", system-ui, -apple-system, sans-serif; line-height: 1.65; }
+h1, h2, h3 { font-family: "Newsreader", Georgia, serif; color: #FFF9F4; letter-spacing: -0.015em; text-wrap: balance; }
+p { text-wrap: pretty; }
+a { color: #3ED598; text-decoration: underline; text-underline-offset: 3px; }
+a:hover { color: #6FF0BC; }
+a:focus-visible, summary:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid #3ED598; outline-offset: 3px; }
+.ss-header { background-color: #3E1230; color: #FFF9F4; }
+.ss-header a { color: #FFF9F4; text-decoration: none; font-weight: 500; }
+.ss-header a:hover { color: #3ED598; text-decoration: underline; text-underline-offset: 4px; }
+.ss-hero { background-color: #3E1230; color: #FFF9F4; }
+.ss-hero h1 { color: #FFF9F4; }
+.ss-hero-intro { color: #F1D9E8; }
+.ss-hero-intro a { color: #3ED598; }
+.ss-tool { background-color: #541C42; color: #FFF9F4; border-radius: 16px; border: 2px solid #8F5E80; }
+.ss-primary { background-color: #3ED598; color: #22101C; border: 2px solid #3ED598; border-radius: 10px; min-height: 52px; font-family: "DM Sans", sans-serif; font-weight: 700; cursor: pointer; transition: background-color 160ms ease, border-color 160ms ease, transform 120ms ease; }
+.ss-primary:hover { background-color: #28C382; border-color: #28C382; color: #22101C; }
+.ss-primary:active { background-color: #1FA76D; border-color: #1FA76D; transform: translateY(2px); }
+.ss-primary:disabled, .ss-primary[aria-disabled="true"] { background-color: #2B6250; border-color: #2B6250; color: #E2C8DA; cursor: not-allowed; transform: none; }
+.ss-secondary { background-color: #3E1230; color: #FFF9F4; border: 2px solid #C99BB9; border-radius: 10px; min-height: 48px; font-family: "DM Sans", sans-serif; font-weight: 600; cursor: pointer; transition: background-color 160ms ease, border-color 160ms ease; }
+.ss-secondary:hover { background-color: #6B2854; border-color: #FFF9F4; color: #FFF9F4; }
+.ss-secondary:active { background-color: #2E0B23; border-color: #3ED598; color: #FFF9F4; }
+.ss-secondary:disabled { background-color: #3E1230; border-color: #7E5573; color: #C99BB9; cursor: not-allowed; }
+.ss-drop, .drop-well { background-color: #3E1230; border: 2px dashed #C99BB9; border-radius: 12px; color: #FFF9F4; }
+.ss-drop:hover, .drop-well:hover, .drop-well.drag-over, .ss-drop[data-dragover="true"] { border-color: #3ED598; background-color: #48193A; }
+input[type="text"], input[type="email"], input[type="number"], textarea, .ss-field-control input { background-color: #3E1230; color: #FFF9F4; border: 2px solid #C99BB9; border-radius: 10px; min-height: 48px; font-family: "DM Sans", sans-serif; font-size: 16px; }
+input[type="text"]:hover, input[type="email"]:hover, textarea:hover { border-color: #F1D9E8; }
+input::placeholder, textarea::placeholder { color: #C99BB9; opacity: 1; }
+label { color: #FFF9F4; font-weight: 600; font-size: 16px; }
+::file-selector-button { background-color: #3E1230; color: #FFF9F4; border: 2px solid #C99BB9; border-radius: 10px; min-height: 46px; padding: 0 18px; font-family: "DM Sans", sans-serif; font-weight: 600; cursor: pointer; }
+::file-selector-button:hover { background-color: #6B2854; border-color: #FFF9F4; }
+details summary { min-height: 48px; cursor: pointer; color: #FFF9F4; font-family: "Newsreader", Georgia, serif; font-weight: 600; }
+details summary:hover { color: #3ED598; }
+table { color: #FFF9F4; border-collapse: collapse; }
+th { font-family: "Newsreader", Georgia, serif; color: #FFF9F4; font-weight: 600; }
+td, th { font-variant-numeric: tabular-nums; }
+.blush-band { background-color: #F1D9E8; color: #22101C; }
+.blush-band h2, .blush-band h3 { color: #22101C; }
+.blush-band a { color: #3E1230; }
+[role="status"] { font-variant-numeric: tabular-nums; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }

@@ -196,12 +196,60 @@ async function retainedStyle(request, response, env, ctx) {
   return response;
 }
 
+function isHex(c) {
+  return (c >= "0" && c <= "9") || (c >= "a" && c <= "f");
+}
+
+async function handleContact(request, env) {
+  const json = (status, body) => new Response(JSON.stringify(body), { status, headers: { "Content-Type": "application/json" } });
+  if (request.method !== "POST") return Response.redirect(new URL("/contact/", request.url), 303);
+  if (!env.DB) return json(503, { ok: false, error: "storage_unavailable" });
+  let body;
+  try {
+    body = await request.json();
+  } catch {
+    return json(400, { ok: false, error: "invalid_body" });
+  }
+  const email = typeof body.email === "string" ? body.email.trim() : "";
+  const message = typeof body.message === "string" ? body.message.trim() : "";
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return json(400, { ok: false, error: "invalid_email" });
+  if (!message) return json(400, { ok: false, error: "empty_message" });
+  if (message.length > 20000) return json(400, { ok: false, error: "message_too_long" });
+  // Rate limit per visitor: 5 messages per 30 minutes from one address.
+  const ip = request.headers.get("cf-connecting-ip") || "";
+  try {
+    const recent = await env.DB.prepare(
+      "SELECT COUNT(*) AS n FROM shipsite_contact_messages WHERE payload LIKE ? AND created_at > datetime('now', '-30 minutes')"
+    ).bind(`%"ip":"${ip.replace(/"/g, "")}"%`).first();
+    if (recent && recent.n >= 5) return json(429, { ok: false, error: "rate_limited" });
+  } catch { /* limit check must never block a real message */ }
+  let id = "";
+  for (let i = 0; i < 16; i++) id += "0123456789abcdef"[Math.floor(Math.random() * 16)];
+  const payload = JSON.stringify({ email, message, ip });
+  try {
+    await env.DB.prepare(
+      "INSERT INTO shipsite_contact_messages (id, email, message, path, payload, created_at) VALUES (?, ?, ?, ?, ?, ?)"
+    ).bind(`msg_${id}`, email, message, typeof body.path === "string" ? body.path.slice(0, 200) : "/contact/", payload, new Date().toISOString()).run();
+  } catch {
+    return json(503, { ok: false, error: "storage_unavailable" });
+  }
+  return json(200, { ok: true, id: `msg_${id}` });
+}
+
 export default {
   async fetch(request, env, ctx) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
+    const url = new URL(request.url);
+    if (url.pathname === "/api/_site/contact") {
+      const apiResponse = await handleContact(request, env);
+      const apiHeaders = new Headers(apiResponse.headers);
+      apiHeaders.set("Cache-Control", "no-store");
+      apiHeaders.set("X-Content-Type-Options", "nosniff");
+      return new Response(apiResponse.body, { status: apiResponse.status, headers: apiHeaders });
+    }
     const response = await retainedStyle(request, await env.ASSETS.fetch(request), env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
