@@ -58,7 +58,6 @@ a { color: var(--at-accent); }
 main { flex: 1; }
 
 .site-header {
-  border-bottom: 1px solid var(--at-secondary);
   background: var(--at-deep);
 }
 .site-header-inner {
@@ -120,7 +119,6 @@ main { flex: 1; }
 
 .site-footer {
   background: var(--at-deep);
-  border-top: 1px solid var(--at-secondary);
   margin-top: 64px;
 }
 .site-footer-inner {
@@ -288,7 +286,6 @@ main { flex: 1; }
 
 .at-result {
   grid-column: 1 / -1;
-  border-top: 1px solid var(--at-secondary);
   padding-top: 18px;
   display: flex;
   flex-direction: column;
@@ -544,3 +541,9 @@ main { flex: 1; }
   .site-footer-groups { grid-template-columns: 1fr; }
   .at-closing-inner { padding: 24px; }
 }
+
+/* Taste: thin rules are for real tables and form fields only. The FAQ's
+   hairlines become space and tone (frame.css draws them with :where(), so a
+   plain class rule here wins the cascade). */
+.ss-faq { border-block-start: 0; }
+.ss-faq-item { border-block-end: 0; }

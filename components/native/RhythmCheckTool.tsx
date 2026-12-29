@@ -323,7 +323,8 @@ export default function RhythmCheckTool({ t }: { t: UiStrings }) {
             {state === "recording" ? t.stopRecording : t.record}
           </button>
 
-          <div className="at-import">
+          <details className="at-import ss-tool-more">
+            <summary>{t.moreOptions}</summary>
             <span className="at-import-label">{t.importLabel}</span>
             <label className="at-filezone" htmlFor="clip-file">
               <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" className="at-filezone-icon">
@@ -342,7 +343,7 @@ export default function RhythmCheckTool({ t }: { t: UiStrings }) {
               className="at-file-input"
               onChange={(e) => onFileChosen(e.target.files?.[0])}
             />
-          </div>
+          </details>
         </div>
 
         <div className="at-status" role="status" aria-live="polite" data-status={state}>

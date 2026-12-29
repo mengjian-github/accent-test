@@ -44,64 +44,6 @@
       ]
     },
     {
-      "id": "how-it-works-summary",
-      "title": "How the check works",
-      "body": "Taking this accent test follows a short path from microphone access or a saved audio file to a local timing report. Nothing in the sequence asks you to create a profile or describe your background.",
-      "steps": [
-        {
-          "title": "Allow the microphone or choose a file",
-          "body": "Press the record control and approve the browser permission prompt when you want to speak live. If you would rather not grant microphone access, import a WAV or MP3 file you already trust and skip the live capture step."
-        },
-        {
-          "title": "Read the passage naturally",
-          "body": "Speak the shown English passage at a comfortable volume, close enough to the microphone that room echo stays low. You do not need to perform or exaggerate; the passage gives every reading the same wording."
-        },
-        {
-          "title": "Let the browser compute timing",
-          "body": "Once the recording stops, the page analyses the audio signal on your device and calculates the timing measurements. Each figure carries the Measured label because it comes from signal analysis rather than opinion."
-        },
-        {
-          "title": "Listen back and check the fit",
-          "body": "Use local playback to hear the exact clip behind the figures. Notice whether a detected pause matches a breath you took or a word you hesitated over, and whether stressed words landed where you intended."
-        },
-        {
-          "title": "Retry or discard cleanly",
-          "body": "Run the passage again whenever you want a fresh reading, and use the visible delete control when you are finished. Starting a new input clears stale results first, so numbers from one clip never mix into another."
-        }
-      ]
-    },
-    {
-      "id": "measured-vs-self-reported",
-      "title": "Measured and Self-reported labels",
-      "body": "An honest accent test separates what a timer can prove from what a listener hears. Measured figures come from signal timing, whereas Self-reported notes record your own judgement while listening back to specific words.",
-      "items": [
-        {
-          "title": "What Measured covers",
-          "body": "A Measured value comes from counting or timing events in the waveform, such as how many syllable groups fall between pauses. The label stays attached to the number wherever it is shown."
-        },
-        {
-          "title": "What Self-reported covers",
-          "body": "A Self-reported observation is a note you make after hearing your playback, such as whether you rounded a vowel or dropped a sound. Your ears supply the judgement, so the page never dresses it up as a machine verdict."
-        },
-        {
-          "title": "Vowel sounds to compare",
-          "body": "Listen for pairs like ship and sheep, or bat and bad, during playback. Notice whether the vowel length or quality changes between the pair, and record what you hear rather than what a chart expects."
-        },
-        {
-          "title": "Rhoticity in everyday words",
-          "body": "Rhoticity describes whether an accent pronounces r after a vowel, as explained in [this overview of rhoticity](https://en.wikipedia.org/wiki/Rhotic_and_non-rhotic_accents). Say car and hard aloud and judge for yourself whether the r is clearly sounded."
-        },
-        {
-          "title": "The cot caught merger",
-          "body": "Some English speakers pronounce cot and caught identically, a pattern called the cot caught merger. Record the two words and listen side by side; whether they merge is a listening observation, not a timing metric."
-        },
-        {
-          "title": "Word variants and stress shifts",
-          "body": "Words such as route or data vary across English-speaking communities, and noun-verb pairs like REcord and reCORD shift stress. Testing your own pronunciation of these words reveals habits a single speaking-rate figure misses."
-        }
-      ]
-    },
-    {
       "id": "origin-and-clarity",
       "title": "Why this never guesses origin",
       "body": "An accent test that claims to pinpoint your country from one short clip is selling a party trick. Voice timing cannot separate a childhood move from a later partner, a favourite teacher, or years spent abroad.",
@@ -193,79 +135,6 @@
       }
     },
     {
-      "id": "worked-example",
-      "title": "A worked example to read along",
-      "body": "The figures below are an illustrative example, not a live reading of your voice. They show how to connect an original passage to timing numbers, and how to verify that a change in delivery produces a sensible difference.",
-      "steps": [
-        {
-          "title": "Use the original passage",
-          "body": "Read this short passage aloud as written: 'Maya packed three notebooks and a warm coat before the early train. At the station, she checked the departure board twice, bought a paper cup of coffee, and found a quiet window seat. Outside, the rain moved steadily across the fields while the carriage filled with soft conversation and the smell of toast.'"
-        },
-        {
-          "title": "Picture illustrative checked output",
-          "body": "Suppose an example reading returns 118 words per minute, six pauses adding up to 4.8 seconds, and closely grouped stressed-word intervals. Because those values are marked as an example, verify your own session only from the Measured figures on your screen."
-        },
-        {
-          "title": "Connect the pattern to phrasing",
-          "body": "In that example, four of the six pauses line up with the passage's commas and full stops. That suggests phrasing followed punctuation rather than breaking mid-thought, while the slower speech pace leaves room for each stressed word to land."
-        },
-        {
-          "title": "Test a deliberate variation",
-          "body": "Read the same lines again with one change: take short silent pauses only at full stops and keep the comma phrases moving. You should expect pause count to fall even if total duration barely changes, which checks that the counter responds to real behaviour."
-        },
-        {
-          "title": "Verify on the working tool",
-          "body": "Never treat an example walkthrough as proof of your own habits. Scroll up to the tool, record your natural delivery, and [measure the same passage on this accent test](/) before comparing your own numbers with the example."
-        }
-      ]
-    },
-    {
-      "id": "retest-comparison",
-      "title": "Make a fair retest comparison",
-      "body": "A retest comparison only means something when the conditions stay similar and you change one habit deliberately. Comparing a rushed first attempt with a relaxed third attempt mixes fatigue, familiarity and room noise together.",
-      "steps": [
-        {
-          "title": "Keep the wording and place",
-          "body": "Use the same passage, the same chair and roughly the same distance from the microphone. Reading the text once silently before recording also stops surprise at unfamiliar words from masquerading as a rhythm change."
-        },
-        {
-          "title": "Change one delivery goal",
-          "body": "Pick a single focus for the second pass, such as letting stressed words carry the sentence or avoiding extra pauses between short phrases. Keep everything else as ordinary as you can."
-        },
-        {
-          "title": "Save both sets of figures",
-          "body": "After your accent test finishes, copy the Measured values into a note or take a screenshot on your device before running again. Keeping a personal record lets you compare without needing an online profile or stored history."
-        },
-        {
-          "title": "Look for direction, not perfection",
-          "body": "A small shift in words per minute can be ordinary variation, whereas pause time dropping by several seconds is harder to explain away. Pair any numerical shift with a listen to playback to confirm it helped clarity."
-        }
-      ]
-    },
-    {
-      "id": "shareable-card",
-      "title": "What goes on a shareable card",
-      "body": "When you download your accent test summary as a PNG, the shareable card is designed to carry observations you would be comfortable showing a friend. It is built to be informative without exposing your voice or personal identity.",
-      "items": [
-        {
-          "title": "Observations and one drill",
-          "body": "The card holds your observed timing notes and one personalized drill chosen around them, so a reader sees both the finding and a concrete next step rather than a vague grade."
-        },
-        {
-          "title": "No voice, name or tracking",
-          "body": "A downloaded card contains no audio clip, no personal name and no tracking link. Sharing the picture never gives anyone a copy of your recording or a way to trace you."
-        },
-        {
-          "title": "No geographic guesses",
-          "body": "Country labels and percentage origins stay off the design entirely. What you share is about rhythm and delivery, not a claim that software can locate your hometown."
-        },
-        {
-          "title": "Export without friction",
-          "body": "Downloading the PNG requires no account, payment or watermark. Because generation happens on your device, the exported image never needs to be uploaded to a rendering server."
-        }
-      ]
-    },
-    {
       "id": "limitations-and-use",
       "title": "Limits of a timing self-check",
       "body": "An accent test built on a browser timer describes a narrow part of speech and cannot stand in for a trained human judgement. Knowing where it stops protects you from reading too much into a single session.",
@@ -285,56 +154,6 @@
         {
           "title": "Fair terms and feedback",
           "body": "Acceptable use and the warranty boundary are set out in the [terms of use](/terms/). If a clean recording produces a result that looks plainly wrong, send the input and expected figures through the [contact page](/contact/)."
-        }
-      ]
-    },
-    {
-      "id": "troubleshooting",
-      "title": "When a clip is rejected",
-      "body": "The page checks incoming audio before producing numbers and refuses clips it cannot measure honestly. Each rejection gives a specific reason so you know what to fix on the next attempt.",
-      "steps": [
-        {
-          "title": "Silence or near-silence",
-          "body": "If the clip is mostly quiet, check that the correct input device is selected and that no hardware mute switch is on. Speak at normal volume about a hand's width from the microphone."
-        },
-        {
-          "title": "Heavy background noise",
-          "body": "Fans, traffic, music or several people talking nearby can drown out speech cues. Move to a softer room with curtains or furnishings, close the window, and record once the background settles."
-        },
-        {
-          "title": "Corrupt or unsupported file",
-          "body": "An imported file must be a readable WAV or MP3 recording. If a download failed or the file uses another container with a renamed extension, export or convert a clean WAV or MP3 copy and import again."
-        },
-        {
-          "title": "Too-short recording",
-          "body": "A few isolated syllables do not give enough rhythm to measure. Read a fuller stretch of the shown passage instead of stopping after the first two or three words."
-        },
-        {
-          "title": "Permission denied or failed retry",
-          "body": "If you dismissed the permission prompt, re-enable microphone access in your browser's site settings or switch straight to WAV/MP3 import. Retry replaces the old attempt, and visible delete clears a finished result from view."
-        }
-      ]
-    },
-    {
-      "id": "privacy-note",
-      "title": "Privacy in your browser",
-      "body": "Your voice stays on your own device from start to finish. Audio analysis and PNG creation run locally in the browser, with no uploads and no cloud recognition behind the page. The [privacy policy](/privacy/) states the same boundary in full.",
-      "items": [
-        {
-          "title": "Nothing uploaded or kept",
-          "body": "We do not store recordings on a server, build voiceprints or run replay analytics on your speech. There is no account database tied to your clips, so deleting locally is the end of the matter."
-        },
-        {
-          "title": "Microphone released cleanly",
-          "body": "When recording stops or you delete the result, microphone tracks are stopped and temporary browser audio URLs are revoked. Your browser's recording indicator should go dark once capture ends."
-        },
-        {
-          "title": "Works offline after loading",
-          "body": "Once the page's static files have loaded, measurement can run with your network connection switched off. That is the simplest way to verify for yourself that no audio leaves the device."
-        },
-        {
-          "title": "No tracking-cookie profiling",
-          "body": "This site sets no advertising or tracking cookies. Details on browser storage are in the [cookie policy](/cookies/), and Accent Test itself is an independent site run by its owner."
         }
       ]
     },
@@ -373,6 +192,10 @@
     {
       "question": "Is Accent Test linked to other websites with similar names?",
       "answer": "No. Accent Test at accenttest.net is an independent project run by its owner and is not affiliated with, sponsored by or endorsed by accent-test.com, BoldVoice or any other site mentioned in comparisons. Names of other services appear only to describe what their public pages offer so visitors can tell the different tools apart."
+    },
+    {
+      "question": "What is the difference between the Measured and Self-reported labels?",
+      "answer": "Measured figures come from signal timing in your browser: words-per-minute pace, pause count, total pause time and stressed-word timing. Self-reported notes record your own judgement while listening back, such as whether a vowel sounded rhotic. The site keeps the two apart so an honest accent test never dresses a listener impression up as a timer proof. The privacy boundary is the same for both: nothing is uploaded, and the [privacy policy](/privacy/) states it in full."
     }
   ],
   "schema": {
