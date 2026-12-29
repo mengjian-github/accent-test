@@ -7,7 +7,7 @@ import { siteEvent } from "@/lib/site-events";
 
 /** The read-aloud passage (same wording for every reading, per the plan). */
 const PASSAGE =
-  "Maya packed three notebooks and a warm coat before the early train. At the station, she checked the departure board twice, bought a paper cup of coffee, and found a quiet window seat. Outside, the rain moved steadily across the fields while the carriage filled with soft conversation and the smell of toast.";
+  "Maya packed three notebooks and a warm coat before the early train. She checked the departure board twice and found a quiet window seat while rain moved across the fields.";
 const PASSAGE_WORDS = PASSAGE.split(/\s+/).filter(Boolean).length;
 const MAX_RECORD_SECONDS = 30;
 const FRAME_SECONDS = 0.02; // analysis hop
