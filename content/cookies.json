@@ -1,0 +1,67 @@
+{
+  "title": "Accent Test Cookie Policy — Storage and Browser Permissions",
+  "description": "How Accent Test uses browser storage, microphone permissions and temporary audio data, and how to clear or block them in your browser.",
+  "h1": "Cookie Policy",
+  "heroText": "Accent Test does not use advertising cookies or cross-site tracking cookies. The speech check runs in your browser and does not need cookies to measure your audio or produce a shareable card.",
+  "ctas": [
+    {
+      "label": "Use the browser-based tool",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "cookies-and-storage",
+      "title": "Cookies and Local Storage",
+      "body": "A cookie is a small text file a site asks your browser to store. The free anonymous check does not set login, advertising or analytics cookies.",
+      "items": [
+        {
+          "title": "No tracking profile",
+          "body": "We do not build an advertising profile from your visits or recordings, and we do not run replay analytics on how you speak."
+        },
+        {
+          "title": "Microphone permission",
+          "body": "When you allow microphone access, that permission is recorded by your browser, not by a marketing cookie. You can change or revoke it at any time in your browser's site settings."
+        }
+      ]
+    },
+    {
+      "id": "temporary-audio",
+      "title": "Temporary Audio Handling",
+      "body": "Recorded or imported audio is held temporarily for playback and measurement in the page. Deleting the clip, starting fresh input or closing the page clears the working session's use of it.",
+      "items": [
+        {
+          "title": "Object URLs and files",
+          "body": "Temporary in-browser references created for playback are released when they are no longer needed. Your imported WAV or MP3 stays on your device and is not copied to a server library."
+        }
+      ]
+    },
+    {
+      "id": "browser-controls",
+      "title": "Managing Browser Storage",
+      "body": "You can clear site data and reset permissions from your browser's privacy or site-information menu. Blocking microphone permission prevents live recording, though you can still read about the tool and use its written guidance.",
+      "items": [
+        {
+          "title": "Questions about storage",
+          "body": "For details on other data the site handles, read the [privacy policy](/privacy/) or reach the owner through [Contact Accent Test](/contact/)."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Cookie Policy",
+    "description": "Cookie and browser storage practices for Accent Test.",
+    "url": "https://accenttest.net/cookies/",
+    "author": {
+      "@type": "Organization",
+      "name": "Accent Test"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Accent Test"
+    }
+  }
+}

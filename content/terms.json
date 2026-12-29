@@ -1,0 +1,86 @@
+{
+  "title": "Accent Test Terms of Use",
+  "description": "The terms for using Accent Test: permitted use, what measured and self-reported results mean, acceptable conduct, and limits on responsibility.",
+  "h1": "Terms of Use",
+  "heroText": "By using Accent Test you agree to these terms. The site provides a free, browser-based speech self-check for personal and educational use and is an independent service, not affiliated with other accent checker products or language schools.",
+  "ctas": [
+    {
+      "label": "Try the speech check",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "acceptable-use",
+      "title": "Using the Tool Fairly",
+      "body": "You may record yourself reading the supplied passage or import audio you have the right to use. You agree not to disrupt the site, probe its security controls, or represent its output as an official credential.",
+      "items": [
+        {
+          "title": "Your audio and rights",
+          "body": "You keep whatever rights you hold in your voice recording. You are responsible for having permission to use any third-party clip you import."
+        },
+        {
+          "title": "Original passage",
+          "body": "The reading passage is provided for running the check and comparing a later attempt with the same text. Do not republish the site's page copy as your own commercial test."
+        }
+      ]
+    },
+    {
+      "id": "meaning-of-results",
+      "title": "What Results Mean",
+      "body": "Pace, pauses and stressed-word timing are measured from the audio in your browser. Guided listening answers about vowel sounds, rhoticity or variants such as the cot caught merger are self-reported, and the profile labels the two kinds of information separately.",
+      "items": [
+        {
+          "title": "No origin verdict",
+          "body": "An accent test describes speech features under specific recording conditions. It does not determine nationality, ethnicity, identity or where you grew up, and it does not issue an official proficiency grade."
+        },
+        {
+          "title": "Comparing attempts",
+          "body": "A retest comparison is most useful with the same passage and similar recording distance. Background noise, microphone quality and speaking differently on purpose can change the measured numbers."
+        }
+      ]
+    },
+    {
+      "id": "availability-and-liability",
+      "title": "Availability and Responsibility",
+      "body": "We aim to keep the tool working in current browsers, but browser support, microphone hardware and network conditions can affect availability. The tool is provided as is, without a guarantee of uninterrupted access or a particular score change.",
+      "items": [
+        {
+          "title": "Not professional advice",
+          "body": "Results are for self-observation and are not medical, diagnostic or speech-therapy advice. Consult a qualified professional for clinical concerns about speech."
+        },
+        {
+          "title": "Limits of liability",
+          "body": "To the extent permitted by law, Accent Test and its owner are not liable for indirect losses arising from reliance on the tool. Nothing in these terms excludes rights or liabilities that cannot lawfully be excluded."
+        }
+      ]
+    },
+    {
+      "id": "changes-and-acceptance",
+      "title": "Changes to These Terms",
+      "body": "Material changes to these terms are reflected on this page. If you do not agree with an updated version, please stop using the site.",
+      "items": [
+        {
+          "title": "Privacy connection",
+          "body": "How audio, browser storage and contact messages are handled is explained in the [Accent Test privacy policy](/privacy/)."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Terms of Use",
+    "description": "Terms governing use of Accent Test.",
+    "url": "https://accenttest.net/terms/",
+    "author": {
+      "@type": "Organization",
+      "name": "Accent Test"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Accent Test"
+    }
+  }
+}

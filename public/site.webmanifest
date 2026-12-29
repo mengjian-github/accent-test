@@ -1,0 +1,16 @@
+{
+  "name": "Accent Test",
+  "short_name": "Accent Test",
+  "description": "Record 30 seconds or import a clip and get your speech pace, pauses and word stress measured in your browser — every item labeled Measured or Self-reported. No sign-up.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#3e1230",
+  "theme_color": "#3e1230",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "title": "Accent Test Privacy: Your Recording Stays in Your Browser",
+  "description": "Read how Accent Test handles microphone audio, imported WAV or MP3 clips, technical logs and contact messages. Recordings are processed in your browser.",
+  "h1": "Privacy: Your Recording Never Leaves Your Browser",
+  "heroText": "Accent Test processes your reading passage and microphone audio in your browser rather than uploading recordings to a server. You can use the accent checker without an account, and you can delete the current clip from the page when you finish.",
+  "ctas": [
+    {
+      "label": "Run the 30-second check",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "audio-data",
+      "title": "Audio You Provide",
+      "body": "The tool uses your microphone only after you explicitly choose to record, and it releases the microphone tracks when recording stops. You can also import a WAV or MP3 file instead.",
+      "items": [
+        {
+          "title": "What the browser reads",
+          "body": "The audio supplies the timing signals behind words-per-minute pace, pauses and stressed-word timing. Those figures are labelled measured; they do not require a cloud transcription service."
+        },
+        {
+          "title": "What is not collected",
+          "body": "There are no saved voice recordings, cloud voice recognition requests, replay analytics or voiceprints built from your voice."
+        }
+      ]
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as which figures were measured and whether the run succeeded) so the owner can tell that the tool keeps working; that summary never includes your recording, its words or any audio."
+    },
+    {
+      "id": "other-data",
+      "title": "Other Data and Cookies",
+      "body": "The site does not require sign-in, so it does not collect an account name, password or profile. Details on browser storage are in the [cookie policy](/cookies/).",
+      "items": [
+        {
+          "title": "Security logs",
+          "body": "Standard hosting and security infrastructure may briefly process technical request data such as IP address, browser type and requested page to deliver the site and prevent abuse."
+        },
+        {
+          "title": "Messages you send",
+          "body": "If you write through the contact form, the message and the reply details you choose to include are kept for the site owner to review and answer. See [Contact Accent Test](/contact/) for what to include."
+        }
+      ]
+    },
+    {
+      "id": "deletion-and-rights",
+      "title": "Your Choices and Requests",
+      "body": "Use the visible delete control to discard the current clip and clear stale results before starting again. Closing or refreshing the page also ends the browser session's use of temporary audio data.",
+      "items": [
+        {
+          "title": "Removing local traces",
+          "body": "Because recordings are not uploaded or stored as saved files on the site, there is usually no server recording for us to retrieve or delete. Browser permissions can be revoked in your browser settings."
+        },
+        {
+          "title": "Privacy requests",
+          "body": "You can ask about access to or deletion of a contact message you sent. Use the form on the contact page and tell us the approximate date and subject of your message."
+        }
+      ]
+    },
+    {
+      "id": "scope-and-changes",
+      "title": "Who Runs This Policy",
+      "body": "Accent Test is an independent site run by its owner. This policy applies to accenttest.net and is written to be read alongside the [Terms of Use](/terms/).",
+      "items": [
+        {
+          "title": "Children's privacy",
+          "body": "The tool is a general-audience self-check and does not knowingly seek personal information from children through accounts or recording archives."
+        },
+        {
+          "title": "Policy updates",
+          "body": "If how the site handles data changes, this page is updated to describe the practice before or when it takes effect. Continued use after an update is subject to the revised policy."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Privacy: Your Recording Never Leaves Your Browser",
+    "description": "How Accent Test handles audio, technical logs and contact messages.",
+    "url": "https://accenttest.net/privacy/",
+    "author": {
+      "@type": "Organization",
+      "name": "Accent Test"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Accent Test"
+    }
+  }
+}

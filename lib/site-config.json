@@ -1,0 +1,1222 @@
+{
+  "title": "Accent Test: Free 30-Second Speech Check, No Sign-Up",
+  "description": "Record 30 seconds or import a clip and get your speech pace, pauses and word stress measured in your browser — every item labeled Measured or Self-reported. No sign-up.",
+  "brandName": "Accent Test",
+  "domain": "accenttest.net",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Accent Test — Free 30-Second English Speech Check",
+    "description": "Accent Test measures your speech pace, pauses and word stress in 30 seconds. Free, browser-only accent test with no sign-up, no uploads and no guesswork.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Accent Test",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "e4e8a3bb1b3948a338b8b7ac79e05f27886edc4dc27170e1a72f4de593922434",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:ca2272c3d36430a394fdadd54c4f0052d45f335389e569ecf45a2cc9dac5c39d",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Accent Test Privacy: Your Recording Stays in Your Browser",
+    "description": "Read how Accent Test handles microphone audio, imported WAV or MP3 clips, technical logs and contact messages. Recordings are processed in your browser.",
+    "index": true,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "d657debe979df05ab7c4fe55566cce19c5af77381d1f63b38150ea73903c0c2c",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:99508c57ad12dc0d044d8ef5b7355a01f58f1e0e044d0a91cf28618b143fbf8c",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Accent Test Terms of Use",
+    "description": "The terms for using Accent Test: permitted use, what measured and self-reported results mean, acceptable conduct, and limits on responsibility.",
+    "index": true,
+    "canonical": "/terms/",
+    "navLabel": "Terms",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "a9c682901b43490a485ea5431daa4280cd26de383d13573f92ea58092cf22920",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:f7490af360dc05c65ab563d825b90d175acade85ac9c0ac30b52f038e9870ad7",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Contact Accent Test — Send a Message to the Owner",
+    "description": "Contact Accent Test about a speech measurement that looks wrong, a browser or microphone issue, a privacy request or an idea for the tool.",
+    "index": true,
+    "canonical": "/contact/",
+    "navLabel": "Contact",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "57995a95fd264c387c1699074b02a584d546af8ecf32a7fc4cf8c1365b935206",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:4f01db0964498872b0a6f85e9e039ef653cb471f80d3268faa89ce6ceccea2c6",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Accent Test Cookie Policy — Storage and Browser Permissions",
+    "description": "How Accent Test uses browser storage, microphone permissions and temporary audio data, and how to clear or block them in your browser.",
+    "index": false,
+    "canonical": "/cookies/",
+    "navLabel": "Accent Test Cookie Policy — Storage and Browser Permissions",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/cookies/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "9de2767e93f6d0898b61ff71593a3573138f2325a9af69762760c006a073e6ba",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:a24b03aa9ee119c846c7cade726f3be6b622582d8b00c09b28f8b7c352b80527",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-29"
+  }
+],
+  "nav": [
+  {
+    "label": "Accent Test",
+    "href": "/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#3e1230",
+  "surface": "#541c42",
+  "text": "#fff9f4",
+  "accent": "#3ed598",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "",
+  "navigationModel": "",
+  "heroComposition": "",
+  "radiusFamily": "",
+  "buttonGeometry": "",
+  "surfaceTreatment": "",
+  "backgroundTexture": "",
+  "dataDisplay": "",
+  "iconLanguage": "",
+  "sectionSequence": [
+    "plum-stage-hero-tool-statusstrip",
+    "opening-short-answer-directly-beneath-tool",
+    "what-your-numbers-mean-paired-with-measured-vs-self-reported",
+    "how-it-works-summary-steps-beside-abstract-rhythm-study-figure",
+    "approaches-compared-comparison-table",
+    "worked-example-paired-with-retest-comparison",
+    "shareable-card-paired-with-origin-and-clarity-blush-band",
+    "limitations-and-use-paired-with-troubleshooting",
+    "privacy-note-on-deep-tone-step",
+    "faq-native-disclosures",
+    "start-now-closing-band-returning-to-tool"
+  ],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    "",
+    "",
+    ""
+  ],
+  "typeScale": 1.28,
+  "headingWeight": 600,
+  "headingCase": "none",
+  "contentMeasure": 72,
+  "maxWidth": 1200,
+  "colors": {
+    "background": "#3e1230",
+    "surface": "#541c42",
+    "text": "#fff9f4",
+    "accent": "#3ed598",
+    "secondary": "#6b2854",
+    "gradient": {
+      "angle": 195,
+      "from": "#3e293c",
+      "to": "#3e4d4f"
+    },
+    "font": "\"DM Sans\", system-ui, -apple-system, sans-serif",
+    "headingFont": "\"Newsreader\", Georgia, serif"
+  },
+  "variantDefaults": {
+    "hero": "",
+    "tool": "",
+    "statusStrip": "",
+    "prose": "",
+    "steps": "",
+    "table": "",
+    "faq": "",
+    "form": "",
+    "actions": "",
+    "media": "",
+    "primary": "",
+    "secondary": ""
+  },
+  "aestheticDirection": "plum prosody press",
+  "customDialect": {
+    "space": {
+      "related": 1.05,
+      "group": 1.15,
+      "section": 1.2
+    },
+    "displayFloorBoost": 1.05,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.6,
+      "distance": 1,
+      "ease": "cubic-bezier(0.2,0,0,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "We measure your timing, never your origin.",
+    "lede": "Read a short passage for 30 seconds and see your pace, pauses and word stress measured privately in your browser."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "tool",
+        "emphasis": "lead",
+        "capability": "speech-rhythm-check"
+      },
+      {
+        "type": "group",
+        "variant": "unbroken plum stage field：从页眉下连续铺开的深梅色 #3E1230 舞台，承载 HeroToo",
+        "children": [
+          {
+            "type": "hero",
+            "variant": "一行紧凑 Newsreader 600 暖白题名（冻结 H1 'Accent Test: 30-Second Speec",
+            "emphasis": "lead"
+          },
+          {
+            "type": "group",
+            "variant": "整块有边界的梅色测量工作台 #541C42（16px 圆角、2px #8F5E80 外缘、内边距 24px）横贯内容宽；",
+            "children": [
+              {
+                "type": "statusStrip",
+                "variant": "贴工作台底边通栏的 role=status 活文本行（底色 #2E0B23、圆角仅下缘跟随外框、15px 字）：idle"
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "variant": "HeroTool intro：紧贴工作台正下方的冻结 opening 短答段落与其中两条原文链接（Measure my"
+          }
+        ]
+      },
+      {
+        "type": "group",
+        "variant": "梅色阅读场：深梅底延续，靠留白、#541C42 与 #2E0B23 平涂色阶分节，共享同一内容左缘",
+        "children": [
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "完整渲染本节标题、导语、五个 h3 解释与末段无总分说明：h2 用 Newsreader 26px 暖白，h3 用 Ne",
+                    "source": "what-your-numbers-mean"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "落在 #541C42 平涂色阶块内（16px 圆角、24px 内边距）渲染完整本节：Measured 与 Self-re",
+                    "source": "measured-vs-self-reported"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "完整渲染本节标题与五个有序步骤：序号用与正文同字号的薄荷数字（不补零），h3 在上、说明在下，无框无底色，步骤间靠 20",
+                    "source": "how-it-works-summary"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "media",
+                    "variant": "栏宽原创抽象节奏研究插图（对应 /images/prosody-interval-study.png，12px 圆角、无"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "table",
+            "variant": "完整渲染本节标题、导语、对照表与三条补充说明：表头下 2px 薄荷实线，偶行压 #541C42 色阶，数字 tabula",
+            "source": "approaches-compared",
+            "collapse": "stack",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "完整渲染本节标题、说明与五步有序实例（保留 35 词示例段落的引文强调和 illustrative numbers 身份",
+                    "source": "worked-example"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 5,
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "完整渲染本节标题、导语与四条有序说明，薄荷正文同字号序号、无框题文行，与左侧实例共享顶缘与间距尺度",
+                    "source": "retest-comparison"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "完整渲染本节标题与三条无框题文行，无图标砖、无虚构下载按钮",
+                    "source": "shareable-card"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "整组落在浅粉梅 #F1D9E8 平涂色带上（16px 圆角、28px 内边距），标题与正文统一改用深梅墨 #22101C",
+                    "source": "origin-and-clarity"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "完整渲染本节：三条适用与不适用边界作无框题文行，h3 点明边界、一句正文说明，共享左缘",
+                    "source": "limitations-and-use"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 6,
+                "children": [
+                  {
+                    "type": "prose",
+                    "variant": "完整渲染本节四条拒绝原因与修法：症状标题作 h3，下面紧跟具体修法，行距宽松、无警示框堆砌",
+                    "source": "troubleshooting"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "variant": "落在 #2E0B23 深一档梅色平涂块上的四条隐私要点（两列题文行、手机单列），保留原文指向 /privacy/ 与 /",
+            "source": "privacy-note"
+          },
+          {
+            "type": "faq",
+            "variant": "单列原生 details/summary 披露：summary 最小点击高 48px、Newsreader 20px 暖",
+            "source": "faq"
+          }
+        ]
+      },
+      {
+        "type": "actions",
+        "variant": "全页唯一收尾带：#2E0B23 深梅平涂大圆角块承载 start-now 冻结标题 'Hear your own rhy",
+        "source": "start-now"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav",
+          "variant": "与首页完全一致的深梅色常规页眉，当前项 Contact Accent Test 以薄荷下划线标出当前页"
+        },
+        {
+          "type": "group",
+          "variant": "深梅色页首组：紧凑题名、冻结开场引言与紧邻的真实联系表单，让访客一眼看到联系通道",
+          "children": [
+            {
+              "type": "hero",
+              "variant": "一行紧凑 Newsreader 600 暖白 H1 'Contact Accent Test'，与打开本页的导航标签同名"
+            },
+            {
+              "type": "prose",
+              "variant": "完整渲染 opening 两段原文（含 'Back to the speech check' 链接到 /），暖粉白正文、"
+            }
+          ]
+        },
+        {
+          "type": "form",
+          "variant": "真正的平台联系表单（form 带 data-shipsite-contact）：落在 #541C42 平涂面上，字段依次",
+          "capability": "contact-message",
+          "children": [
+            {
+              "type": "select",
+              "label": "Topic",
+              "name": "topic",
+              "options": [
+                "A result that looks wrong",
+                "Browser or microphone issue",
+                "Privacy request",
+                "An idea for the tool"
+              ]
+            },
+            {
+              "type": "input",
+              "label": "Reply email",
+              "name": "email",
+              "placeholder": "you@example.com",
+              "inputType": "email"
+            },
+            {
+              "type": "textarea",
+              "label": "Your message",
+              "name": "message",
+              "placeholder": "Tell us what happened, your browser and device, or your privacy question…",
+              "required": true
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "完整渲染 What to Include 段落与题文列表项，无框题文行；其中浏览器、时长、Measured 项与'不要附",
+                  "source": "what-to-write"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "完整渲染 What We Cannot Do 两段导语与两个题文项（含原文 cookie policy 链接），整组落在",
+                  "source": "limits-and-replies"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "variant": "与首页一致的深梅页脚，完整包含 Product 与 Policies 链接组与 footer_note"
+        }
+      ]
+    }
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav",
+          "variant": "同一深梅页眉"
+        },
+        {
+          "type": "hero",
+          "variant": "深梅标题带中的一行紧凑 Newsreader 暖白 H1，不加图片"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "stack",
+              "span": 9,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "完整渲染音频本地处理各段文字与列表：行高 1.7、段距半行以上、行宽 72 字符，既有事实数字不另造新值",
+                  "source": "audio-data"
+                },
+                {
+                  "type": "prose",
+                  "variant": "完整渲染其他数据段落与指向 /cookies/ 的原文链接，链接薄荷下划线",
+                  "source": "other-data"
+                },
+                {
+                  "type": "prose",
+                  "variant": "完整渲染删除与权利各段：浏览器内删除步骤与联系权利各成自然段，行距宽松，关键操作名加粗",
+                  "source": "deletion-and-rights"
+                },
+                {
+                  "type": "prose",
+                  "variant": "完整渲染适用范围与变更段落，保留原文链接",
+                  "source": "scope-and-changes"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "variant": "同一深梅页脚，含全部五条公开路由入口"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav",
+          "variant": "同一深梅页眉"
+        },
+        {
+          "type": "hero",
+          "variant": "一行紧凑 Newsreader 暖白 H1 居左，下方直接进条款正文，无营销元素"
+        },
+        {
+          "type": "stack",
+          "variant": "单栏舒适阅读列（由 kit 阅读容器承载行宽），四节依次排布、靠大段间距而非分割线分节",
+          "children": [
+            {
+              "type": "prose",
+              "variant": "完整渲染 Acceptable use 各段与列表，16.5px DM Sans、行高 1.7、段间距 ≥0.8 行，禁",
+              "source": "acceptable-use"
+            },
+            {
+              "type": "prose",
+              "variant": "完整渲染 Meaning of results 全部段落与列表，保留指向首页工具的原文链接（薄荷下划线），Measure",
+              "source": "meaning-of-results"
+            },
+            {
+              "type": "prose",
+              "variant": "完整渲染可用性与责任段落，行距 1.7，不作额外营销注释",
+              "source": "availability-and-liability"
+            },
+            {
+              "type": "prose",
+              "variant": "完整渲染条款变更与接受段落，保留原文内部链接",
+              "source": "changes-and-acceptance"
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "variant": "同一深梅页脚，链接覆盖全部公开路由"
+        }
+      ]
+    }
+  },
+  "/cookies/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav",
+          "variant": "同一深梅页眉"
+        },
+        {
+          "type": "hero",
+          "variant": "深梅短题带：一行紧凑 Newsreader 暖白 Cookie 政策 H1，下方直接进入存储说明"
+        },
+        {
+          "type": "prose",
+          "variant": "完整渲染 Cookies and storage 各段与清单，所有存储口径以原文为准、链接薄荷下划线",
+          "source": "cookies-and-storage"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "完整渲染 Temporary audio 段落：临时音频与内存释放关系按原文逐段排开，行高 1.7、行宽 70 字符",
+                  "source": "temporary-audio"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "完整渲染 Browser controls 各浏览器控制说明与列表，浏览器菜单名用加粗文本，整组置于 #541C42 平",
+                  "source": "browser-controls"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "footer",
+          "variant": "同一深梅页脚，含 Cookie Policy 链接与全部其他公开页面链接"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "tool",
+          "emphasis": "lead",
+          "capability": "speech-rhythm-check"
+        },
+        {
+          "type": "group",
+          "variant": "unbroken plum stage field：从页眉下连续铺开的深梅色 #3E1230 舞台，承载 HeroToo",
+          "children": [
+            {
+              "type": "hero",
+              "variant": "一行紧凑 Newsreader 600 暖白题名（冻结 H1 'Accent Test: 30-Second Speec",
+              "emphasis": "lead"
+            },
+            {
+              "type": "group",
+              "variant": "整块有边界的梅色测量工作台 #541C42（16px 圆角、2px #8F5E80 外缘、内边距 24px）横贯内容宽；",
+              "children": [
+                {
+                  "type": "statusStrip",
+                  "variant": "贴工作台底边通栏的 role=status 活文本行（底色 #2E0B23、圆角仅下缘跟随外框、15px 字）：idle"
+                }
+              ]
+            },
+            {
+              "type": "prose",
+              "variant": "HeroTool intro：紧贴工作台正下方的冻结 opening 短答段落与其中两条原文链接（Measure my"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "variant": "梅色阅读场：深梅底延续，靠留白、#541C42 与 #2E0B23 平涂色阶分节，共享同一内容左缘",
+          "children": [
+            {
+              "type": "row",
+              "children": [
+                {
+                  "type": "group",
+                  "span": 7,
+                  "children": [
+                    {
+                      "type": "prose",
+                      "variant": "完整渲染本节标题、导语、五个 h3 解释与末段无总分说明：h2 用 Newsreader 26px 暖白，h3 用 Ne",
+                      "source": "what-your-numbers-mean"
+                    }
+                  ]
+                },
+                {
+                  "type": "group",
+                  "span": 5,
+                  "children": [
+                    {
+                      "type": "prose",
+                      "variant": "落在 #541C42 平涂色阶块内（16px 圆角、24px 内边距）渲染完整本节：Measured 与 Self-re",
+                      "source": "measured-vs-self-reported"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "row",
+              "children": [
+                {
+                  "type": "group",
+                  "span": 5,
+                  "children": [
+                    {
+                      "type": "steps",
+                      "variant": "完整渲染本节标题与五个有序步骤：序号用与正文同字号的薄荷数字（不补零），h3 在上、说明在下，无框无底色，步骤间靠 20",
+                      "source": "how-it-works-summary"
+                    }
+                  ]
+                },
+                {
+                  "type": "group",
+                  "span": 7,
+                  "children": [
+                    {
+                      "type": "media",
+                      "variant": "栏宽原创抽象节奏研究插图（对应 /images/prosody-interval-study.png，12px 圆角、无"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "table",
+              "variant": "完整渲染本节标题、导语、对照表与三条补充说明：表头下 2px 薄荷实线，偶行压 #541C42 色阶，数字 tabula",
+              "source": "approaches-compared",
+              "collapse": "stack",
+              "mobilePresentation": "cards"
+            },
+            {
+              "type": "row",
+              "children": [
+                {
+                  "type": "group",
+                  "span": 7,
+                  "children": [
+                    {
+                      "type": "steps",
+                      "variant": "完整渲染本节标题、说明与五步有序实例（保留 35 词示例段落的引文强调和 illustrative numbers 身份",
+                      "source": "worked-example"
+                    }
+                  ]
+                },
+                {
+                  "type": "group",
+                  "span": 5,
+                  "children": [
+                    {
+                      "type": "steps",
+                      "variant": "完整渲染本节标题、导语与四条有序说明，薄荷正文同字号序号、无框题文行，与左侧实例共享顶缘与间距尺度",
+                      "source": "retest-comparison"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "row",
+              "children": [
+                {
+                  "type": "group",
+                  "span": 6,
+                  "children": [
+                    {
+                      "type": "prose",
+                      "variant": "完整渲染本节标题与三条无框题文行，无图标砖、无虚构下载按钮",
+                      "source": "shareable-card"
+                    }
+                  ]
+                },
+                {
+                  "type": "group",
+                  "span": 6,
+                  "children": [
+                    {
+                      "type": "prose",
+                      "variant": "整组落在浅粉梅 #F1D9E8 平涂色带上（16px 圆角、28px 内边距），标题与正文统一改用深梅墨 #22101C",
+                      "source": "origin-and-clarity"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "row",
+              "children": [
+                {
+                  "type": "group",
+                  "span": 6,
+                  "children": [
+                    {
+                      "type": "prose",
+                      "variant": "完整渲染本节：三条适用与不适用边界作无框题文行，h3 点明边界、一句正文说明，共享左缘",
+                      "source": "limitations-and-use"
+                    }
+                  ]
+                },
+                {
+                  "type": "group",
+                  "span": 6,
+                  "children": [
+                    {
+                      "type": "prose",
+                      "variant": "完整渲染本节四条拒绝原因与修法：症状标题作 h3，下面紧跟具体修法，行距宽松、无警示框堆砌",
+                      "source": "troubleshooting"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "prose",
+              "variant": "落在 #2E0B23 深一档梅色平涂块上的四条隐私要点（两列题文行、手机单列），保留原文指向 /privacy/ 与 /",
+              "source": "privacy-note"
+            },
+            {
+              "type": "faq",
+              "variant": "单列原生 details/summary 披露：summary 最小点击高 48px、Newsreader 20px 暖",
+              "source": "faq"
+            }
+          ]
+        },
+        {
+          "type": "actions",
+          "variant": "全页唯一收尾带：#2E0B23 深梅平涂大圆角块承载 start-now 冻结标题 'Hear your own rhy",
+          "source": "start-now"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [
+  {
+    "id": "contact-message",
+    "title": "Contact message preparation",
+    "summary": "Trims and validates the visitor's contact note text in the browser for the site's message form (rendered with data-shipsite-contact, which handles delivery to the owner and its own live sent/error status line); this browser step never claim",
+    "operation": "text-transform",
+    "params": {
+      "pipeline": [
+        "trim"
+      ],
+      "sourceInput": "message"
+    },
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Only the text the visitor chooses to send through the site contact form is transmitted for the owner to read; no recordings are attached.",
+    "inputs": [
+      {
+        "id": "email",
+        "kind": "text",
+        "label": "Reply email"
+      },
+      {
+        "id": "message",
+        "kind": "text",
+        "label": "Your message",
+        "required": true
+      }
+    ],
+    "outputs": [
+      {
+        "kind": "text",
+        "label": "Prepared message text"
+      }
+    ],
+    "states": {
+      "idle": "Choose a topic and write your note; please leave voice files out of your first m",
+      "working": "Checking your note…",
+      "success": "Note ready to hand to the contact form.",
+      "error": "Please enter a message before sending.",
+      "empty": "Your message box is still empty."
+    },
+    "validation": [
+      {
+        "id": "message-required",
+        "rule": "message.trim().length = 10",
+        "message": "Please write a little more detail (at least 10 characters) so we can understand the issue."
+      }
+    ],
+    "limits": {
+      "maxInputBytes": 32768,
+      "notes": "Text note and reply address only; no voice attachments are collected or stored here."
+    },
+    "telemetry": [
+      "contact-message-run"
+    ]
+  }
+],
+  "toolSpecs": [
+  {
+    "id": "speech-rhythm-check",
+    "title": "Accent Test 30-second speech rhythm check",
+    "jtbd": "Records up to 30 seconds of the visitor reading the shown English passage, or imports a WAV/MP3 clip, and measures words-per-minute pace, pause count and time, and stressed-word timing in the browser, labelling each number Measured.",
+    "inputs": [
+      {
+        "id": "clip",
+        "kind": "file",
+        "label": "Import WAV or MP3",
+        "help": "Either press the 'Record my speech' microphone button (which toggles to 'Stop recording') or upload a file to #clip-file. The tool wrapper is [data-tool] with a data-state attribute that moves from id",
+        "required": true,
+        "typical": {
+          "kind": "speech",
+          "profile": "10 to 30 seconds of clear solo English speech in WAV or MP3 format, up to 10 MB",
+          "content": "spoken English passage read aloud by one speaker"
+        }
+      }
+    ],
+    "output": {
+      "label": "Measured speech rhythm profile",
+      "description": "On success, [data-tool-output] renders a code-drawn rhythm strip (energy bars with stress caps and shaded pause intervals) plus three large numeric readouts labelled 'Words per minute', 'Pauses' (coun"
+    },
+    "acceptance": [
+      {
+        "id": "platform-wav-measured",
+        "given": {},
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Measured"
+          },
+          {
+            "kind": "contains",
+            "value": "Words per minute"
+          },
+          {
+            "kind": "contains",
+            "value": "Stressed-word timing"
+          },
+          {
+            "kind": "not-contains",
+            "value": "%"
+          }
+        ],
+        "files": {
+          "clip": {
+            "name": "shipsite-test-music.wav",
+            "mimeType": "audio/wav",
+            "base64": "UklGRiQAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQAAAAA="
+          }
+        },
+        "expectedState": "success"
+      },
+      {
+        "id": "second-clip-far-measured",
+        "given": {},
+        "expect": [],
+        "actions": [
+          {
+            "do": "upload",
+            "target": "#clip-file",
+            "fixture": "music-wav-far"
+          },
+          {
+            "do": "wait-for",
+            "target": "[data-tool]",
+            "attr": "data-state",
+            "value": "success",
+            "timeoutMs": 8000
+          },
+          {
+            "do": "assert-text",
+            "target": "[data-tool-output]",
+            "contains": "Measured"
+          },
+          {
+            "do": "assert-text",
+            "target": "[data-tool-output]",
+            "contains": "Words per minute"
+          }
+        ],
+        "expectedState": "success"
+      },
+      {
+        "id": "unsupported-file-rejected",
+        "given": {},
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "WAV or MP3"
+          }
+        ],
+        "actions": [
+          {
+            "do": "upload",
+            "target": "#clip-file",
+            "fixture": "text-csv"
+          },
+          {
+            "do": "assert-text",
+            "target": "[data-tool]",
+            "contains": "WAV or MP3"
+          }
+        ],
+        "expectedState": "error"
+      },
+      {
+        "id": "playback-toggles-pause",
+        "given": {},
+        "expect": [],
+        "actions": [
+          {
+            "do": "upload",
+            "target": "#clip-file",
+            "fixture": "music-wav"
+          },
+          {
+            "do": "wait-for",
+            "target": "[data-tool]",
+            "attr": "data-state",
+            "value": "success",
+            "timeoutMs": 8000
+          },
+          {
+            "do": "click",
+            "target": "[data-action=playback]"
+          },
+          {
+            "do": "assert-text",
+            "target": "[data-action=playback]",
+            "contains": "Pause"
+          },
+          {
+            "do": "click",
+            "target": "[data-action=playback]"
+          },
+          {
+            "do": "assert-text",
+            "target": "[data-action=playback]",
+            "contains": "Play"
+          }
+        ]
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "录音与导入的 WAV/MP3 只在浏览器内存中用 Web Audio 解码分析，不上传、不写 Cookie 或本地存储；停止、重录、删除或离开页面时停止全部 MediaStreamTrack 并 revokeObjectURL 释放临时 Blob，不生成声纹。"
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Records up to 30 seconds of the visitor reading the shown English passage, or imports a WAV/MP3 clip, and measures words-per-minute pace, pause count and time, and stressed-word timing in the browser, labelling each number Measured."],"requiresAuth":false,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": null,
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "1f22b3e1aaffe43cfacd53b6d99bdebab3d7e8bcccceb09948ebe6e6868c21dd",
+  "assetPlan": [
+  {
+    "path": "/images/entities/accenttest-net-home.svg",
+    "subject": "Accent Test (accenttest.net)",
+    "purpose": "",
+    "alt": "Accent Test (accenttest.net)",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "accenttest-net-home",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/accent-test-com-pricing.svg",
+    "subject": "Accent Test (accent-test.com)",
+    "purpose": "",
+    "alt": "Accent Test (accent-test.com)",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "accent-test-com-pricing",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/boldvoice-oracle-entry.svg",
+    "subject": "BoldVoice Accent Oracle",
+    "purpose": "",
+    "alt": "BoldVoice Accent Oracle",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "boldvoice-oracle-entry",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root {\n  --background: #3E1230;\n  --surface: #541C42;\n  --surface-alt: #2E0B23;\n  --text: #FFF9F4;\n  --accent: #3ED598;\n  --on-accent: #22101C;\n  --secondary: #6B2854;\n  --blush: #F1D9E8;\n  --plum-muted: #E8CBDF;\n  --plum-line: #C99BB9;\n  --plum-edge: #8F5E80;\n  --mint-hover: #28C382;\n  --mint-active: #1FA76D;\n  --mint-dim: #2B6250;\n  --danger: #FFB3C4;\n  --line: #C99BB9;\n  --radius: 12px;\n  --font-heading: \"Newsreader\", Georgia, serif;\n  --font-body: \"DM Sans\", system-ui, -apple-system, sans-serif;\n}\nhtml { background-color: #3E1230; color: #FFF9F4; }\nbody { background-color: #3E1230; color: #FFF9F4; font-family: \"DM Sans\", system-ui, -apple-system, sans-serif; line-height: 1.65; }\nh1, h2, h3 { font-family: \"Newsreader\", Georgia, serif; color: #FFF9F4; letter-spacing: -0.015em; text-wrap: balance; }\np { text-wrap: pretty; }\na { color: #3ED598; text-decoration: underline; text-underline-offset: 3px; }\na:hover { color: #6FF0BC; }\na:focus-visible, summary:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 3px solid #3ED598; outline-offset: 3px; }\n.ss-header { background-color: #3E1230; color: #FFF9F4; }\n.ss-header a { color: #FFF9F4; text-decoration: none; font-weight: 500; }\n.ss-header a:hover { color: #3ED598; text-decoration: underline; text-underline-offset: 4px; }\n.ss-hero { background-color: #3E1230; color: #FFF9F4; }\n.ss-hero h1 { color: #FFF9F4; }\n.ss-hero-intro { color: #F1D9E8; }\n.ss-hero-intro a { color: #3ED598; }\n.ss-tool { background-color: #541C42; color: #FFF9F4; border-radius: 16px; border: 2px solid #8F5E80; }\n.ss-primary { background-color: #3ED598; color: #22101C; border: 2px solid #3ED598; border-radius: 10px; min-height: 52px; font-family: \"DM Sans\", sans-serif; font-weight: 700; cursor: pointer; transition: background-color 160ms ease, border-color 160ms ease, transform 120ms ease; }\n.ss-primary:hover { background-color: #28C382; border-color: #28C382; color: #22101C; }\n.ss-primary:active { background-color: #1FA76D; border-color: #1FA76D; transform: translateY(2px); }\n.ss-primary:disabled, .ss-primary[aria-disabled=\"true\"] { background-color: #2B6250; border-color: #2B6250; color: #E2C8DA; cursor: not-allowed; transform: none; }\n.ss-secondary { background-color: #3E1230; color: #FFF9F4; border: 2px solid #C99BB9; border-radius: 10px; min-height: 48px; font-family: \"DM Sans\", sans-serif; font-weight: 600; cursor: pointer; transition: background-color 160ms ease, border-color 160ms ease; }\n.ss-secondary:hover { background-color: #6B2854; border-color: #FFF9F4; color: #FFF9F4; }\n.ss-secondary:active { background-color: #2E0B23; border-color: #3ED598; color: #FFF9F4; }\n.ss-secondary:disabled { background-color: #3E1230; border-color: #7E5573; color: #C99BB9; cursor: not-allowed; }\n.ss-drop, .drop-well { background-color: #3E1230; border: 2px dashed #C99BB9; border-radius: 12px; color: #FFF9F4; }\n.ss-drop:hover, .drop-well:hover, .drop-well.drag-over, .ss-drop[data-dragover=\"true\"] { border-color: #3ED598; background-color: #48193A; }\ninput[type=\"text\"], input[type=\"email\"], input[type=\"number\"], textarea, .ss-field-control input { background-color: #3E1230; color: #FFF9F4; border: 2px solid #C99BB9; border-radius: 10px; min-height: 48px; font-family: \"DM Sans\", sans-serif; font-size: 16px; }\ninput[type=\"text\"]:hover, input[type=\"email\"]:hover, textarea:hover { border-color: #F1D9E8; }\ninput::placeholder, textarea::placeholder { color: #C99BB9; opacity: 1; }\nlabel { color: #FFF9F4; font-weight: 600; font-size: 16px; }\n::file-selector-button { background-color: #3E1230; color: #FFF9F4; border: 2px solid #C99BB9; border-radius: 10px; min-height: 46px; padding: 0 18px; font-family: \"DM Sans\", sans-serif; font-weight: 600; cursor: pointer; }\n::file-selector-button:hover { background-color: #6B2854; border-color: #FFF9F4; }\ndetails summary { min-height: 48px; cursor: pointer; color: #FFF9F4; font-family: \"Newsreader\", Georgia, serif; font-weight: 600; }\ndetails summary:hover { color: #3ED598; }\ntable { color: #FFF9F4; border-collapse: collapse; }\nth { font-family: \"Newsreader\", Georgia, serif; color: #FFF9F4; font-weight: 600; }\ntd, th { font-variant-numeric: tabular-nums; }\n.blush-band { background-color: #F1D9E8; color: #22101C; }\n.blush-band h2, .blush-band h3 { color: #22101C; }\n.blush-band a { color: #3E1230; }\n[role=\"status\"] { font-variant-numeric: tabular-nums; }\n@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }",
+  "qualityData": {"cloudUploads":false,"retentionDays":0,"donation":false},
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "contact-message",
+    "speech-rhythm-check"
+  ],
+  "authE2E": true,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Newsreader:wght@400;700&display=swap"],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Product",
+    "links": [
+      {
+        "label": "Accent Test",
+        "href": "/"
+      },
+      {
+        "label": "Contact Accent Test",
+        "href": "/contact/"
+      }
+    ]
+  },
+  {
+    "title": "Policies",
+    "links": [
+      {
+        "label": "Privacy Policy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms of Use",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookie Policy",
+        "href": "/cookies/"
+      }
+    ]
+  }
+],
+  "footerNote": "Accent Test is an independent site run by its owner, not affiliated with accent-test.com, BoldVoice or other services named in comparisons. Recordings stay in your browser, and results describe speech timing rather than origin, nationality, clinical diagnosis or hiring suitability."
+}

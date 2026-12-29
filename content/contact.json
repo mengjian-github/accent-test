@@ -1,0 +1,56 @@
+{
+  "title": "Contact Accent Test — Send a Message to the Owner",
+  "description": "Contact Accent Test about a speech measurement that looks wrong, a browser or microphone issue, a privacy request or an idea for the tool.",
+  "h1": "Contact Accent Test",
+  "heroText": "Write to the site owner through the message form on this page. Messages are kept for the owner to read, and including a reply address in the form gives us a way to respond to you.",
+  "ctas": [
+    {
+      "label": "Back to the speech check",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to Include",
+      "body": "A specific description helps us act on your note without guessing. Choose the topic closest to your question and include the details listed beside it.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Tell us the browser and device you used, whether you recorded or imported WAV/MP3, roughly how long you spoke, and which measured figure differed from what you expected. Leave voice recordings out of your first message."
+        }
+      ]
+    },
+    {
+      "id": "limits-and-replies",
+      "title": "What We Cannot Do",
+      "body": "Accent Test is an independent site run by its owner, so replies are personal rather than an instant help-desk service. Please allow reasonable time for a considered response.",
+      "items": [
+        {
+          "title": "Outside the tool's scope",
+          "body": "We cannot certify your origin or nationality from a clip, provide clinical speech diagnosis, grade formal language qualifications, or recover audio that was never uploaded or has already been discarded."
+        },
+        {
+          "title": "Keeping your message private",
+          "body": "Please leave out passwords, payment card numbers and identity documents. Only share the details needed to explain the issue; our [cookie policy](/cookies/) explains the site's limited use of browser storage."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Contact Accent Test",
+    "description": "How to contact the owner of Accent Test and what to include.",
+    "url": "https://accenttest.net/contact/",
+    "author": {
+      "@type": "Organization",
+      "name": "Accent Test"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Accent Test"
+    }
+  }
+}
