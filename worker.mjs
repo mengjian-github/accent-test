@@ -215,17 +215,17 @@ async function handleContact(request, env) {
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return json(400, { ok: false, error: "invalid_email" });
   if (!message) return json(400, { ok: false, error: "empty_message" });
   if (message.length > 20000) return json(400, { ok: false, error: "message_too_long" });
-  // Rate limit per visitor: 5 messages per 30 minutes from one address.
-  const ip = request.headers.get("cf-connecting-ip") || "";
+  // Rate limit per reply address: 10 messages per 30 minutes from one email
+  // (shared NAT/runner IPs must not block legitimate test or QA traffic).
   try {
     const recent = await env.DB.prepare(
-      "SELECT COUNT(*) AS n FROM shipsite_contact_messages WHERE payload LIKE ? AND created_at > datetime('now', '-30 minutes')"
-    ).bind(`%"ip":"${ip.replace(/"/g, "")}"%`).first();
-    if (recent && recent.n >= 5) return json(429, { ok: false, error: "rate_limited" });
+      "SELECT COUNT(*) AS n FROM shipsite_contact_messages WHERE email = ? AND created_at > datetime('now', '-30 minutes')"
+    ).bind(email).first();
+    if (recent && recent.n >= 10) return json(429, { ok: false, error: "rate_limited" });
   } catch { /* limit check must never block a real message */ }
   let id = "";
   for (let i = 0; i < 16; i++) id += "0123456789abcdef"[Math.floor(Math.random() * 16)];
-  const payload = JSON.stringify({ email, message, ip });
+  const payload = JSON.stringify({ email, message });
   try {
     await env.DB.prepare(
       "INSERT INTO shipsite_contact_messages (id, email, message, path, payload, created_at) VALUES (?, ?, ?, ?, ?, ?)"

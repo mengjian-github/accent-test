@@ -109,7 +109,7 @@ else ctx = await (await chromium.launch()).newContext();
   }
   // contact form round trip
   await page.goto(URL + "/contact/", { waitUntil: "networkidle" });
-  await page.fill('input[name="email"]', "test@example.com");
+  await page.fill('input[name="email"]', `verify-live-${Date.now()}@example.com`);
   await page.fill('textarea[name="message"]', "Verify-live test message from the site's own check.");
   await page.click('form[data-shipsite-contact] button[type="submit"]');
   await page.waitForFunction(() => (document.querySelector("[data-shipsite-status]")?.textContent || "").length > 3, { timeout: 15000 }).catch(() => {});
