@@ -3,6 +3,8 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import type { UiStrings } from "@/lib/ui-strings";
 
+import { siteEvent } from "@/lib/site-events";
+
 /** The read-aloud passage (same wording for every reading, per the plan). */
 const PASSAGE =
   "Maya packed three notebooks and a warm coat before the early train. At the station, she checked the departure board twice, bought a paper cup of coffee, and found a quiet window seat. Outside, the rain moved steadily across the fields while the carriage filled with soft conversation and the smell of toast.";
@@ -207,7 +209,7 @@ export default function RhythmCheckTool({ t }: { t: UiStrings }) {
     setError("");
     setResult(null);
     const analysis = await decodeClip(blob);
-    if (!analysis) { showError(t.decodeFailed); return; }
+    if (!analysis) { siteEvent("task_failed", { stage: "decode" }); showError(t.decodeFailed); return; }
     if (objectUrlRef.current) URL.revokeObjectURL(objectUrlRef.current);
     const url = URL.createObjectURL(blob);
     objectUrlRef.current = url;
@@ -223,6 +225,7 @@ export default function RhythmCheckTool({ t }: { t: UiStrings }) {
     const lower = file.name.toLowerCase();
     const ok = /audio\/(wav|x-wav|wave|mpeg|mp3)/i.test(file.type) || /\.(wav|mp3)$/.test(lower);
     if (!ok) {
+      siteEvent("clip_rejected", { reason: "unsupported_file_type" });
       showError(t.badFileType);
       return;
     }
@@ -231,6 +234,7 @@ export default function RhythmCheckTool({ t }: { t: UiStrings }) {
 
   const startRecording = useCallback(async () => {
     setError("");
+    if (result) siteEvent("retake_start");
     if (!navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === "undefined") {
       showError(t.micUnsupported);
       return;
@@ -257,7 +261,7 @@ export default function RhythmCheckTool({ t }: { t: UiStrings }) {
       stopTracks();
       showError(t.micDenied);
     }
-  }, [handleBlob, showError, stopTracks, t.micDenied, t.micUnsupported, t.statusRecording]);
+  }, [handleBlob, showError, stopTracks, result, t.micDenied, t.micUnsupported, t.statusRecording]);
 
   const stopRecording = useCallback(() => {
     if (recorderRef.current?.state === "recording") recorderRef.current.stop();
@@ -279,7 +283,7 @@ export default function RhythmCheckTool({ t }: { t: UiStrings }) {
   const togglePlayback = useCallback(() => {
     const audio = audioRef.current;
     if (!audio || !clipUrl) return;
-    if (audio.paused) { void audio.play(); } else { audio.pause(); }
+    if (audio.paused) { siteEvent("listen_answered"); void audio.play(); } else { audio.pause(); }
   }, [clipUrl]);
 
   const seek = useCallback((value: number) => {

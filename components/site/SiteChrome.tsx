@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { siteConfig as config, type SiteConfig } from "@/lib/site-config";
+import AnalyticsLoader from "@/components/AnalyticsLoader";
 import type { ReactNode } from "react";
 
 const brand = String(config.brandName ?? "Accent Test");
@@ -92,6 +93,7 @@ export default function SiteChrome({ children }: { children: ReactNode }) {
       <a className="ss-skip" href="#main">
         Skip to content
       </a>
+      <AnalyticsLoader />
       <SiteHeader config={config} />
       <main id="main">{children}</main>
       <SiteFooter config={config} />

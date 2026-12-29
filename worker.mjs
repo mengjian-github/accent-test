@@ -236,6 +236,73 @@ async function handleContact(request, env) {
   return json(200, { ok: true, id: `msg_${id}` });
 }
 
+// ---------------------------------------------------------------------------
+// POST /api/_site/events — client measurement events into D1 (shipsite_events).
+// ---------------------------------------------------------------------------
+const EVENT_NAMES = new Set([
+  "task_start", "task_complete", "task_error", "task_failed", "export",
+  "clip_rejected", "retake_start", "listen_answered", "page_view",
+  "cta_click", "paywall_shown",
+]);
+const SERVER_ONLY_EVENT_RE = /^(checkout_|purchase|refund|contact_)/;
+
+function eventResponse(status, message) {
+  return new Response(JSON.stringify({ ok: status < 400, error: message }), {
+    status,
+    headers: { "Content-Type": "application/json" },
+  });
+}
+
+async function handleEvents(request, env) {
+  if (request.method !== "POST") {
+    return eventResponse(405, "method_not_allowed");
+  }
+  const d1 = env.DB;
+  if (!d1) return eventResponse(503, "events_db_unavailable");
+  let body;
+  try {
+    body = await request.json();
+  } catch {
+    return eventResponse(400, "invalid_json");
+  }
+  if (!body || typeof body !== "object") return eventResponse(400, "invalid_body");
+  const name = typeof body.name === "string" ? body.name : "";
+  if (!name || name.length > 64 || SERVER_ONLY_EVENT_RE.test(name) || !EVENT_NAMES.has(name)) {
+    return eventResponse(422, "event_name_rejected");
+  }
+  const path = typeof body.path === "string" ? body.path.slice(0, 512) : "";
+  let props = "{}";
+  if (body.props !== undefined && body.props !== null) {
+    try {
+      props = JSON.stringify(body.props);
+      if (props.length > 4096) props = "{}";
+    } catch {
+      return eventResponse(400, "invalid_props");
+    }
+  }
+  const occurredAt =
+    typeof body.at === "string" && body.at
+      ? body.at.slice(0, 64)
+      : new Date().toISOString();
+  const sid =
+    typeof body.sid === "string" && body.sid ? body.sid.slice(0, 64) : null;
+  const bytes = new Uint8Array(8);
+  crypto.getRandomValues(bytes);
+  const id = "evt_" + Array.from(bytes, (b) => b.toString(16).padStart(2, "0")).join("");
+  try {
+    await d1
+      .prepare(
+        "INSERT INTO shipsite_events (id, name, path, props, occurred_at, sid) VALUES (?, ?, ?, ?, ?, ?)"
+      )
+      .bind(id, name, path, props, occurredAt, sid)
+      .run();
+  } catch (err) {
+    console.error("events_insert_failed", err && err.message);
+    return eventResponse(500, "insert_failed");
+  }
+  return eventResponse(200, "recorded");
+}
+
 export default {
   async fetch(request, env, ctx) {
     const secureUrl = httpsRedirectFor(request.url);
@@ -245,6 +312,13 @@ export default {
     const url = new URL(request.url);
     if (url.pathname === "/api/_site/contact") {
       const apiResponse = await handleContact(request, env);
+      const apiHeaders = new Headers(apiResponse.headers);
+      apiHeaders.set("Cache-Control", "no-store");
+      apiHeaders.set("X-Content-Type-Options", "nosniff");
+      return new Response(apiResponse.body, { status: apiResponse.status, headers: apiHeaders });
+    }
+    if (url.pathname === "/api/_site/events") {
+      const apiResponse = await handleEvents(request, env);
       const apiHeaders = new Headers(apiResponse.headers);
       apiHeaders.set("Cache-Control", "no-store");
       apiHeaders.set("X-Content-Type-Options", "nosniff");
