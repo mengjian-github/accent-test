@@ -223,7 +223,6 @@ export default function RhythmCheckTool({ t }: { t: UiStrings }) {
     const lower = file.name.toLowerCase();
     const ok = /audio\/(wav|x-wav|wave|mpeg|mp3)/i.test(file.type) || /\.(wav|mp3)$/.test(lower);
     if (!ok) {
-      if (fileInputRef.current) fileInputRef.current.value = "";
       showError(t.badFileType);
       return;
     }
@@ -333,6 +332,7 @@ export default function RhythmCheckTool({ t }: { t: UiStrings }) {
             <input
               ref={fileInputRef}
               id="clip-file"
+              data-tool-input="clip"
               type="file"
               accept=".wav,.mp3,audio/wav,audio/mpeg"
               className="at-file-input"
