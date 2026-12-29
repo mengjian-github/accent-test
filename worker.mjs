@@ -1,3 +1,11 @@
+// Unified visitor sign-in and relay-verified payment webhook: platform-owned
+// modules, rewritten on every build (owner-accounts.md). Mounted before the
+// site's own handlers; when their secrets are unbound they answer null and the
+// fallbacks in backend/ serve the same routes.
+import { handleShipsiteAuth } from "./lib/shipsite-auth.mjs";
+import { handleShipsiteRelay } from "./lib/shipsite-relay.mjs";
+import { handleApi } from "./backend/api.mjs";
+import { fulfillStripeEvent } from "./backend/pay.mjs";
 // CSP script-src (CSP_SCRIPT_SRC wrangler var):
 //   unset / anything else -> no script-src of either kind (the default). The
 //                            enforced header still carries base-uri,
@@ -309,7 +317,19 @@ export default {
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const canonical = publicHostRedirect(request, env);
     if (canonical) return Response.redirect(canonical, 308);
+    // Unified visitor sign-in (bridge) first: when SHIPSITE_SIGN_IN_BROKER and
+    // SHIPSITE_SIGN_IN_BROKER_KEY are bound it owns /api/auth/* and returns
+    // non-null; unbound it returns null and the site's fallback handlers below
+    // serve the request (owner-accounts.md).
+    const authResponse = await handleShipsiteAuth(request, env, { projectId: env.SHIPSITE_PROJECT_ID });
+    if (authResponse) return authResponse;
+    // Relay-verified payment webhook (platform bridge), then the site's own
+    // direct /api/pay routes. Both fulfillment paths share fulfillStripeEvent.
+    const relayResponse = await handleShipsiteRelay(request, env, { projectId: env.SHIPSITE_PROJECT_ID, fulfill: (event, e) => fulfillStripeEvent(event, e) });
+    if (relayResponse) return relayResponse;
     const url = new URL(request.url);
+    const apiResponse = await handleApi(request, env);
+    if (apiResponse) return apiResponse;
     if (url.pathname === "/api/_site/contact") {
       const apiResponse = await handleContact(request, env);
       const apiHeaders = new Headers(apiResponse.headers);
