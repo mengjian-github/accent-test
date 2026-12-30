@@ -1236,8 +1236,12 @@
     }
   ],
   "footerNote": "Accent Test is an independent site run by its owner, not affiliated with accent-test.com, BoldVoice or other services named in comparisons. Recordings stay in your browser, and results describe speech timing rather than origin, nationality, clinical diagnosis or hiring suitability.",
+  "contactEmail": "hello@accenttest.net",
+  "attribution": false,
   "analyticsTags": {
     "ga4": "G-DE22BJPQN5",
+    "clarity": "100wufkwszi",
+    "gtm": "GTM-P5342MQK",
     "plausible": {
       "src": "https://plausible.shipsolo.io/js/script.js",
       "domain": "accenttest.net"
