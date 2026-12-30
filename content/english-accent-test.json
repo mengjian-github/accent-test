@@ -1,0 +1,137 @@
+{
+  "title": "English Accent Test: Check Your Speech in 30 Seconds",
+  "description": "See what an English accent test measures — pace, pauses and stressed-word timing — and check your own speech in 30 seconds with browser-only measurements.",
+  "h1": "English Accent Test: Check Your Accent Features in 30 Seconds",
+  "heroText": "An English accent test checks features of how you speak English. In 30 seconds, a signal-based test can measure pace (words per minute), pause count, total pause time and stressed-word timing — exactly the figures this site's browser tool reports. It describes patterns in a speech clip; it cannot tell where you are from, and it does not assign a country, origin or native score. Start with the [30-second tool](/), then use the steps below to collect a clean clip and interpret it carefully.",
+  "ctas": [
+    {
+      "label": "Run the 30-second check",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Read how audio stays private",
+      "href": "/privacy/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "thirty-second-steps",
+      "title": "Run the check step by step",
+      "body": "The most useful English accent test attempt is a clean, unforced sample of your ordinary speech, not a performance of the accent you think you have. Open the [working tool on the home page](/) to complete the task there; this guide explains what to do around its controls and how to read the result.\n\nBefore you begin, choose a reasonably quiet room and turn off nearby sources of steady noise, such as a fan or music. Keep the microphone at one consistent distance. A laptop or phone resting on a table can pick up handling noise, so leave the device still while you read.",
+      "items": [
+        {
+          "title": "1. Record with the microphone or import a file",
+          "body": "Use the record control and grant microphone access when your browser asks. If you already have a suitable recording, or microphone permission is unavailable, use the import control with a WAV or MP3 file. For this English accent test, choose imported audio with one speaker, no background music and no other people talking over the passage. A clean recording gives you a much clearer basis for checking the measurements than a noisy clip with impressive-looking figures."
+        },
+        {
+          "title": "2. Read the shown passage naturally",
+          "body": "Read the passage shown by the tool aloud at a comfortable volume. Keep your mouth the same distance from the microphone throughout, and do not slow down merely to sound careful or speed up to sound fluent. If you stumble, continue naturally rather than restarting the sentence repeatedly. A real hesitation is useful evidence when you later inspect the pauses; a deliberately corrected performance hides part of what you wanted to hear."
+        },
+        {
+          "title": "3. Let the browser analyse on your device",
+          "body": "Once recording or import finishes, allow the browser to analyse the audio locally on your device. Keep the page open while it works, and avoid starting another task inside the page before the result appears. If a clip is rejected, read the specific reason rather than treating the rejection as an accent result. Silence, heavy noise, a damaged file or insufficient usable speech requires a better input, not a reinterpretation of missing figures."
+        },
+        {
+          "title": "4. Use playback to check the evidence",
+          "body": "Use local playback to hear the exact clip behind the figures. Listen once without looking for problems, then listen again with a specific question: where did I pause, where did I rush, and which words did I emphasize? Playback is not a decorative extra. It is how you connect an abstract measurement to an audible event and notice when microphone position, room noise or an editing cut has affected what the signal contains."
+        }
+      ]
+    },
+    {
+      "id": "features-and-labels",
+      "title": "Features measured from timing — and their limits",
+      "body": "In this English accent test, every timing figure carries the **Measured** label. That label tells you how the value was obtained: it came from analysing the audio signal. It does not mean that a particular value is good, bad, native or non-native. There is no single ideal pace or pause pattern, because delivery changes with the task, audience, fatigue and speaking situation.\n\nTiming features are useful because they are comparatively easy to define and repeat. Their limitation is just as important: they describe when speech happens, not the full sound of every vowel and consonant.",
+      "items": [
+        {
+          "title": "Pace: words per minute",
+          "body": "Pace expresses speech rate as words per minute for the passage. It summarizes the clip as a whole rather than identifying each slow or fast phrase. Two readers can therefore receive a similar pace figure while sounding very different: one may speak steadily, while another combines quick phrases with long silences. Check pace beside the pause figures and with playback instead of treating it as a complete rhythm profile. When an English accent test reports words per minute, it is describing quantity of words over time, not pronunciation accuracy."
+        },
+        {
+          "title": "Pause count and total pause time",
+          "body": "Pause count reports how many pauses were detected, while total pause time sums the detected pause duration. They answer different questions. Several brief pauses can produce a high count with modest total pause time; one long interruption can contribute heavily to total time with little effect on count. Listen to each conspicuous pause before assigning meaning to it. A pause at a clause boundary, a breath before a difficult name and a hesitation caused by a noise interruption may all look less alike in playback than in a summary."
+        },
+        {
+          "title": "Stressed-word timing",
+          "body": "Stressed-word timing concerns the timing of stressed words or stressed syllables in the measured speech. In English rhythm, content words often carry prominence while shorter function words are compressed between them. Your own reading may organize that prominence differently, and a fixed passage gives you a stable reference for noticing the pattern. This figure still comes from timing signals. It is not a direct judgment of whether each stress choice matches a model pronunciation."
+        },
+        {
+          "title": "What timing cannot measure",
+          "body": "Vowel quality, rhoticity and word-variant stress do not come from the timing figures. Vowel quality concerns the sound of a vowel relative to other vowels. Rhoticity concerns whether you pronounce r in words such as **car** and **mirror**, and after vowels more generally. Word-variant stress here covers choices such as cot/caught-type alternations. These belong in the self-reported listening checklist below, where your ears and playback supply the evidence."
+        }
+      ]
+    },
+    {
+      "id": "fixed-practice-passage",
+      "title": "A fixed 30-second practice passage",
+      "body": "Use one fixed passage for every attempt when your goal is to compare pace, pauses and stressed-word timing over time. Changing the text changes word length, syllable structure, clause boundaries and opportunities for hesitation, so a difference between sessions could belong to the material rather than to your speaking. A stable English accent test passage removes that avoidable source of variation.\n\nThe original passage below is designed for about 30 seconds at a comfortable reading pace. Content words are spaced so that stressed syllables tend to fall at fairly even intervals. Read it as meaningful prose, not with a mechanical beat.",
+      "items": [
+        {
+          "title": "Passage: the late ferry",
+          "body": "> Near the quiet harbour, Martin checked the bright ferry schedule and counted the crates beside the wooden gate. A brisk wind carried salt across the narrow road, but the old vessel remained steady against the pier. Three travellers hurried down the steps, shook out their coats and lifted heavy bags aboard. Martin watched the deck lights shimmer on the dark water while the crew prepared to leave. Before the horn sounded, he noticed a small dog sleeping peacefully beneath a striped bench."
+        },
+        {
+          "title": "How to keep attempts comparable",
+          "body": "Keep the wording, microphone position, room and reading posture as consistent as practical. Use the same comfortable volume and avoid practising each line until the passage becomes memorized performance; memorization can remove the pauses you originally wanted to observe. Between attempts, note the session and your Measured figures in your own document. Then listen to the same line in each clip, such as the ferry schedule sentence, so a numerical difference is accompanied by an audible comparison."
+        }
+      ]
+    },
+    {
+      "id": "listening-examples",
+      "title": "Self-reported listening: examples and a checklist",
+      "body": "Self-reported does not mean careless. It means that you, rather than the timing analyser, are making the judgment. This part of an English accent test works best when you listen for one feature at a time and compare concrete word pairs instead of asking yourself a vague question such as \"Do I sound British?\" Use playback from the same clip whenever possible, because memory often smooths over details that are audible on replay.\n\nFor vowel quality, choose one vowel and listen to how you shape it in different contexts. Compare the vowel in **ship** with **sheep**, then **full** with **fool**. You are not trying to label yourself from one pair; you are checking whether the contrast is clear to your ear and whether your mouth position changes between the words.",
+      "items": [
+        {
+          "title": "Vowel quality checklist",
+          "body": "Replay a sentence containing the target vowel and write down the word, not just an impression. For example, compare **cot** and **cat**, or **man** and **men**, and note whether you hear two distinct vowel qualities or something closer together. Then try the same words in another sentence. A difference that survives several contexts is stronger evidence than a change produced when you slow down and deliberately articulate."
+        },
+        {
+          "title": "Rhoticity checklist",
+          "body": "Listen for r in **car**, **mirror**, **hard** and **corner**, including positions after vowels. Ask two separate questions: can you hear an r-like quality, and does it appear in every position where r is written? Avoid judging only from careful isolated words. Check the words inside the passage you actually recorded, because connected speech can make your ordinary pattern easier to hear than a consciously emphasized pronunciation."
+        },
+        {
+          "title": "Word-variant stress checklist",
+          "body": "For cot/caught-type alternations, record or replay **cot** and **caught** in short phrases such as \"the cot\" and \"I caught it,\" so the surrounding sounds do not supply the whole impression. Listen for whether the vowels contrast in your own speech. Treat this as a vocabulary-specific observation, not a geography quiz: one word pair cannot establish where someone grew up or how they speak every word."
+        },
+        {
+          "title": "Turn notes into self-reported entries",
+          "body": "A useful note names the feature, the example words and what you heard: for instance, \"rhoticity — heard r in car and corner; less clear in mirror on playback.\" That is more informative than \"strong r accent,\" and it remains editable after another listening pass. In an English accent test, keeping these notes beside, but separate from, the Measured timing figures preserves the difference between signal output and listener judgment."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "Worked example you can edit and check",
+      "body": "Here is a reproducible way to work from a real clip to a checked interpretation without inventing precision. Use this English accent test workflow in the [browser tool](/), and edit the bracketed observation prompts after listening to your own result.\n\n**Editable input plan:** Read the fixed ferry passage once at normal volume. On the first listen back, mark three moments: [first noticeable pause], [fastest-sounding phrase] and [word emphasized more than neighbours]. On the second listen, decide whether each moment is audible speech behaviour or an artifact such as a chair scrape.\n\n**Checked output to compare with your result:** Your pace line should carry **Measured** and express words per minute. Pause count and total pause time should each carry **Measured** and describe different things. Stressed-word timing should carry **Measured** and be checked against the stressed moments you heard. Your vowel, rhoticity and word-variant notes remain **Self-reported**, with your example words attached.",
+      "items": [
+        {
+          "title": "A plausible mismatch and how to resolve it",
+          "body": "Suppose your note says, \"I paused after harbour and before the vessel remained steady,\" but playback reveals only one of those silences and a long fan noise at the other point. Do not rewrite the note to make it sound fluent. Record that the first pause is audible, inspect the noise interval, and improve the room before making another attempt. The verification difference is between what you remembered and what the clip actually contains."
+        },
+        {
+          "title": "Troubleshooting rejected or confusing input",
+          "body": "If recording does not start, check browser microphone permission and confirm that another application is not monopolizing the input device. If imported audio fails, try a valid WAV or MP3 and check that it contains clear speech rather than silence or music. If playback sounds clipped, lower your speaking level slightly or move the device farther away instead of shouting less clearly. If a pause figure looks surprising, locate a corresponding silence in playback before accepting or rejecting the interpretation."
+        },
+        {
+          "title": "Limitations of this worked example",
+          "body": "One reading cannot establish your typical speaking rate across conversations, presentations and phone calls. A passage read aloud also constrains vocabulary and syntax, so it is not an unscripted interview. Finally, timing can align with a rhythm you hear without explaining every cause of that rhythm. Use the example as a repeatable observation exercise: input, Measured output, playback verification and a separate listening note."
+        }
+      ]
+    },
+    {
+      "id": "retakes-and-comparison",
+      "title": "Retakes, deletion and day-to-day comparison",
+      "body": "You can re-record the same passage whenever you want a fresh sample. Use **re-record** when you are ready for another attempt rather than trying to append new speech to the old clip. For any puzzling result, check a detected pause or fast burst against playback first. A session comparison is most meaningful when you change one condition at a time: keep the passage and recording setup steady while testing, for example, a calmer speaking pace.\n\nAfter finishing, use the visible **delete** control to remove the working clip from the session. In this English accent test, nothing is stored between visits. Cross-day comparison therefore comes from your own note: save the date you choose for your journal, the fixed passage, your Measured numbers and your brief playback observations on your own device. Write down recording conditions as well, because a change from laptop microphone to headset can explain differences that have nothing to do with accent."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What can a 30-second reading tell me — and what can it leave out?",
+      "answer": "A 30-second reading can provide a compact sample of pace, pause count, total pause time and stressed-word timing, each shown as Measured. Playback lets you connect those figures to audible moments, while a Self-reported checklist can record your judgments about selected vowels, rhoticity and word variants. It cannot summarize every speaking situation, conversational turn-taking or every feature of pronunciation. Treat the English accent test result as a profile of this clip and these selected features, not as a complete portrait of your speech."
+    },
+    {
+      "question": "Is my recording uploaded to a server?",
+      "answer": "No. Recording, file import, analysis and local playback take place in your browser, so the audio is not uploaded for this measurement. You can delete the clip with the visible delete control when you finish. Read the [privacy policy](/privacy/) for the site's full explanation of how audio stays in your browser and remains deletable, and for details about browser permissions and temporary handling."
+    }
+  ]
+}

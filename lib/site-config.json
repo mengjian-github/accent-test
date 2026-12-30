@@ -154,12 +154,27 @@
       "copyContractRef": "copy:a24b03aa9ee119c846c7cade726f3be6b622582d8b00c09b28f8b7c352b80527",
       "verdict": "not_applicable",
       "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/english-accent-test/",
+      "contentKey": "english-accent-test",
+      "role": "guide",
+      "title": "English Accent Test: Check Your Speech in 30 Seconds",
+      "description": "See what an English accent test measures — pace, pauses and stressed-word timing — and check your own speech in 30 seconds with browser-only measurements.",
+      "index": true,
+      "navLabel": "English accent test",
+      "lastModified": "2026-12-30",
+      "canonical": "/english-accent-test/"
     }
   ],
   "nav": [
     {
       "label": "Accent Test",
       "href": "/"
+    },
+    {
+      "label": "English accent test",
+      "href": "/english-accent-test/"
     }
   ],
   "navGroups": [],
@@ -1214,6 +1229,10 @@
         {
           "label": "Contact Accent Test",
           "href": "/contact/"
+        },
+        {
+          "label": "English accent test",
+          "href": "/english-accent-test/"
         }
       ]
     },

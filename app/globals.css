@@ -526,6 +526,40 @@ main { flex: 1; }
 .contact-form textarea { min-height: 140px; resize: vertical; }
 .contact-status { margin: 0; min-height: 1.5em; font-size: 0.95rem; color: var(--at-muted, rgba(255,249,244,0.78)); }
 
+.at-guide-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.at-guide-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.at-guide-card {
+  background: var(--at-surface);
+  border-radius: var(--at-radius-lg);
+  padding: 24px;
+}
+
+.at-guide-card > :first-child { margin-top: 0; }
+.at-guide-card h3 { margin-bottom: 10px; }
+.at-guide-card p { margin: 0; }
+
+.at-guide-quote {
+  margin: 0;
+  padding: 16px 20px;
+  background: var(--at-deep);
+  border-radius: var(--at-radius);
+  font-family: var(--at-font-display);
+  font-size: 1.15rem;
+  line-height: 1.6;
+}
+
 @media (max-width: 760px) {
   .doc-head { padding: 40px 16px 0; }
   .doc-lede, .doc-page { padding: 0 16px; }
