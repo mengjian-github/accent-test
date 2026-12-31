@@ -39,7 +39,9 @@ export default function AnalyticsLoader() {
       if (typeof ga4 === "string" && ga4) {
         const w = window as unknown as Record<string, unknown> & { dataLayer?: unknown[]; gtag?: (...args: unknown[]) => void };
         w.dataLayer = w.dataLayer || [];
-        w.gtag = function gtag(...args: unknown[]) { (w.dataLayer as unknown[]).push(args); };
+        // gtag.js reads the Arguments object itself; a rest-parameter array is
+        // ignored and GA4 records nothing.
+        w.gtag = function gtag() { (w.dataLayer as unknown[]).push(arguments); };
         w.gtag("js", new Date());
         w.gtag("config", ga4);
         script(`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(ga4)}`, {}, `gtag-js-${ga4}`);
@@ -59,9 +61,9 @@ export default function AnalyticsLoader() {
       if (typeof clarity === "string" && clarity) {
         const w = window as unknown as Record<string, unknown>;
         const wAny = w as { clarity?: ((...args: unknown[]) => void) & { q?: unknown[] } };
-        wAny.clarity = wAny.clarity || function clarityFn(...args: unknown[]) {
+        wAny.clarity = wAny.clarity || function clarityFn() {
           const fn = wAny.clarity as ((...args: unknown[]) => void) & { q?: unknown[] };
-          (fn.q = fn.q || []).push(args);
+          (fn.q = fn.q || []).push(arguments);
         };
         script(`https://www.clarity.ms/tag/${encodeURIComponent(clarity)}`, {}, `clarity-${clarity}`);
       }

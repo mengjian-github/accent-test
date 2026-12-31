@@ -69,6 +69,7 @@ binding = "CF_VERSION_METADATA"
 SHIPSITE_PROJECT_ID = "prj_613ac826-aed"
 NEXT_PUBLIC_SITE_URL = "https://prj-613ac826-aed-accent-test.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+CSP_SCRIPT_SRC = "enforce"
 
 [[env.production.d1_databases]]
 binding = "DB"
