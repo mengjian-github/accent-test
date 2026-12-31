@@ -1,0 +1,177 @@
+{
+  "title": "What Accent Do I Have? A Timing Check and a Self-Report Example",
+  "description": "What is my accent? See what a 30-second speech timing check can and cannot measure, then describe your own accent with a worked self-report example.",
+  "h1": "What Accent Do I Have? Start with the Answer",
+  "heroText": "If you are asking what is my accent, the honest answer is a description of audible features, not a country label. Run the [30-second speech check](/#tool) for measured rhythm numbers, then use the steps and editable example below to add the vowel, rhoticity and stress notes that timing cannot measure.",
+  "ctas": [
+    {
+      "label": "Run the 30-second check",
+      "href": "/#tool",
+      "primary": true
+    },
+    {
+      "label": "Read the full English accent test method",
+      "href": "/english-accent-test/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-accent-do-i-have",
+      "title": "What accent do I have? Start with the answer",
+      "body": "You do not have one accent label hiding inside your voice. You have a set of audible habits — how your vowels sit in the mouth, whether r sounds after vowels, where stress lands, and how your speech is timed — and listeners interpret those habits through their own experience. A useful answer to what is my accent therefore has two parts: a short description of the features a listener can hear, and an honest note about what remains uncertain.\n\nA timing check is the easiest part to measure, and it is only one part. Use it to get objective rhythm evidence, then add listening notes. If you want a repeatable protocol for collecting a clean clip and reading the result carefully, the [English accent test guide](/english-accent-test/) walks through the whole routine.",
+      "items": [
+        {
+          "title": "1. Record one clean sample",
+          "body": "Open the [speech rhythm check](/#tool) and record yourself reading the passage on screen, or import a WAV or MP3 clip. Use a quiet room, a steady microphone distance and your ordinary reading voice. A short, unforced sample is more informative than a theatrical one."
+        },
+        {
+          "title": "2. Read the measured numbers as rhythm evidence",
+          "body": "Words per minute, pause count, total pause time and stressed-word timing describe how this clip was delivered. They are a starting observation, not a verdict about your background. Note them exactly as shown."
+        },
+        {
+          "title": "3. Listen once for each feature",
+          "body": "On playback, listen separately for vowel quality, rhoticity and stress. Write down the words you actually heard rather than an overall impression. The next sections give concrete word pairs to compare."
+        },
+        {
+          "title": "4. Write one sentence and edit it after a second listen",
+          "body": "Combine the features into a plain description, for example: \"I speak at a moderate pace, pause at clause boundaries, pronounce r after vowels in most words, and keep a clear contrast between ship and sheep.\" That is an accent self assessment someone can check, revise and compare over time."
+        }
+      ]
+    },
+    {
+      "id": "what-the-30-second-check-measures",
+      "title": "What the 30-second check measures — and what it never names",
+      "body": "The browser check analyses the audio signal on your device. It reports four timing values, each marked **Measured** because the value came from the signal rather than from a listener's opinion. Those values are useful precisely because they are narrow: they describe when speech happens, not the quality of the sounds.\n\nIt never names a country, region, nationality or native speaker status. It cannot hear vowel quality, rhoticity or which syllable you stress in a particular word. A fast pace does not prove a regional accent any more than a slow one does, and a pause pattern can change with the room, the microphone or how tired you are. Treat the output as evidence about this clip only.",
+      "table": {
+        "caption": "What the timing check reports and what it cannot name",
+        "columns": ["Question a visitor asks", "What the timing check answers"],
+        "rows": [
+          {
+            "cells": ["How fast did I read the passage?", "Words per minute, marked Measured."]
+          },
+          {
+            "cells": ["How often did I stop, and for how long?", "Pause count and total pause time, both marked Measured."]
+          },
+          {
+            "cells": ["Where did emphasis fall?", "Stressed-word timing: the spacing of stressed landmarks, marked Measured."]
+          },
+          {
+            "cells": ["Where is my accent from?", "Nothing. The check has no origin, country or region output."]
+          },
+          {
+            "cells": ["How do my vowels sound?", "Nothing. Vowel quality needs a listening note, not a timing number."]
+          },
+          {
+            "cells": ["Do I pronounce r after vowels?", "Nothing. Rhoticity is a self-reported observation."]
+          }
+        ]
+      }
+    },
+    {
+      "id": "features-listeners-use",
+      "title": "The features a listener actually uses: vowel quality, rhoticity, stress",
+      "body": "When someone says you have a certain accent, they are usually reacting to three feature families. None needs a phonetics lab to notice, and all three can be written down from a careful replay of your own clip.",
+      "items": [
+        {
+          "title": "Vowel quality",
+          "body": "Vowel quality is the sound of a vowel relative to the other vowels in your speech. English has several vowel pairs that differ mainly in quality, such as ship and sheep, full and fool, or cot and cat. Listen to a word in your clip, repeat it slowly, then put it next to its pair. You are not grading yourself; you are writing whether the two vowels sound clearly different and in which direction they move. The [English phonology overview](https://en.wikipedia.org/wiki/English_phonology) shows how these vowel contrasts are described."
+        },
+        {
+          "title": "Rhoticity",
+          "body": "Rhoticity is whether an r-like sound appears after a vowel, as in car, hard, mirror, corner and paper. A rhotic speaker pronounces an r in those positions; a non-rhotic speaker usually does not, though the pattern can vary by word and by how carefully someone is speaking. Pick three or four r-words from your recorded passage, listen twice, and write down each one separately instead of assigning yourself a single rhotic label. The [rhotic and non-rhotic accents article](https://en.wikipedia.org/wiki/Rhotic_and_non-rhotic_accents) explains the distinction and why it varies."
+        },
+        {
+          "title": "Stress",
+          "body": "Stress covers two related habits: which syllable stands out in a word, and which words stand out in a sentence. English tends to give more weight to content words and squeeze function words between them. A useful check is a word with a noun and verb pattern, such as record, or a longer word such as conversation or departure: say it in a sentence and note which syllable you stress. Then listen to a sentence from your clip and mark the words that sound strongest. The [stress and vowel reduction section](https://en.wikipedia.org/wiki/English_phonology#Stress_and_vowel_reduction) covers how English organizes prominence."
+        },
+        {
+          "title": "How to keep self-report notes honest",
+          "body": "Listen to one feature at a time, write the exact words you tested, and separate what is audible on playback from what you remember or expect. If a second listen changes your mind, edit the note and keep the earlier version in your own document. A note such as \"rhoticity: r audible in car and corner, weaker in mirror\" is more useful than \"I sound British\" or \"I sound American\", and it is something another person can check against the same clip."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "A worked example: one clip, its measured numbers, its feature notes",
+      "body": "Here is one clip worked from start to finish so you can see which claims come from the timing signal and which come from listening. The reader recorded the short passage used in the site's example: \"Maya packed three notebooks and a warm coat before the early train. At the station, she checked the departure board twice, bought a paper cup of coffee, and found a quiet window seat. Outside, the rain moved steadily across the fields while the carriage filled with soft conversation and the smell of toast.\" These values are an illustrative worked example, not a reading of your voice; the tool itself shows your own Measured figures.\n\nThe measured rows describe rhythm. The note rows are a **Self-reported** listening check: they use your ears, the words you chose to test and playback from the same clip. No timing number can confirm a vowel pronunciation, and no single word pair can map to a country.",
+      "table": {
+        "caption": "One worked clip: measured rhythm beside self-reported feature notes",
+        "columns": ["Feature", "Observation for this clip", "Label"],
+        "rows": [
+          {
+            "cells": ["Pace", "118 words per minute", "Measured"]
+          },
+          {
+            "cells": ["Pause count", "6 pauses detected", "Measured"]
+          },
+          {
+            "cells": ["Total pause time", "4.8 seconds across the clip", "Measured"]
+          },
+          {
+            "cells": ["Stressed-word timing", "Stressed landmarks closely grouped across phrases", "Measured"]
+          },
+          {
+            "cells": ["Vowel quality note", "Ship/sheep, full/fool and coat/seat checked on playback; note which pairs contrast clearly", "Self-reported"]
+          },
+          {
+            "cells": ["Rhoticity note", "Warm, carriage, paper and departure: write whether r is audible after each vowel", "Self-reported"]
+          },
+          {
+            "cells": ["Stress note", "Notebooks, conversation and departure: write which syllable stands out and which sentence words carry emphasis", "Self-reported"]
+          }
+        ]
+      },
+      "items": [
+        {
+          "title": "What the numbers prove about this clip",
+          "body": "They support statements about delivery: this reader finished in a certain time, paused a certain number of times and kept stressed words relatively close together. They do not prove a country of origin, a first language, a native-speaker status or a particular vowel sound. That limit is why the editable notes below stay separate from the measured figures instead of turning one number into a label."
+        },
+        {
+          "title": "A mismatch worth noting",
+          "body": "If your own measured pace is fast but playback shows several long pauses, both observations can be true: quick phrases and long silence can average out. Write both down and describe how they alternate instead of choosing whichever number sounds more like an accent."
+        }
+      ]
+    },
+    {
+      "id": "describe-your-own-accent",
+      "title": "Describe your own accent in plain words",
+      "body": "Use this order to describe your accent for a friend, a speaking partner or your own notes. It keeps claims specific and makes uncertainty visible.",
+      "items": [
+        {
+          "title": "Step 1 — State the sample",
+          "body": "Say what you recorded, how long the sample was and whether it was read or spontaneous. \"Read a short passage once into a laptop microphone\" is enough context."
+        },
+        {
+          "title": "Step 2 — Add measured rhythm",
+          "body": "Report the four numbers with their source: for example, \"the check measured 118 words per minute, six pauses, 4.8 seconds total pause time and closely grouped stressed words.\" Numbers without an origin claim stay honest."
+        },
+        {
+          "title": "Step 3 — Add one listening note per feature",
+          "body": "Use the feature list: vowel quality, rhoticity and stress. Each note should name the words you tested and what you heard. \"I pronounce r in hard and corner but not in paper\" says more than \"non-rhotic accent\"."
+        },
+        {
+          "title": "Step 4 — Add confidence and context",
+          "body": "Finish with what the sample cannot tell you: a single read passage does not show how you speak in an interview, with friends or in another language. If you later record a second clip, keep the passage and microphone position similar and compare one feature at a time."
+        },
+        {
+          "title": "Step 5 — Use the description",
+          "body": "A written description is useful for checking progress, preparing for a speaking exam or clearing up a misunderstanding about what \"accent\" means. If you want the timing numbers refreshed, return to the [speech rhythm check](/#tool), and keep the [English accent test guide](/english-accent-test/) beside it for a repeatable procedure."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can a speech check tell me where my accent is from?",
+      "answer": "No. The timing check analyses pace and pauses in the clip and has no geographic output. Origin labels come from listeners who may infer a city, region or language background from vowels, rhoticity and stress — and listeners often disagree. Describe the features you hear rather than treating one label as fact."
+    },
+    {
+      "question": "Is an accent self assessment accurate?",
+      "answer": "It is accurate about what a careful listener can hear from a specific sample and much less accurate as a wide generalization. Record a clean clip, use playback, note exact words and update the note after a second listen. Keep the claim limited to the sample, and it stays checkable."
+    },
+    {
+      "question": "How do I describe my accent to someone else?",
+      "answer": "Lead with the sample, add the four measured timing figures, then one note each for vowel quality, rhoticity and stress, naming the words you tested. End with what you cannot tell from one recording. This structure keeps a plain description specific without turning it into a claim about where you are from."
+    }
+  ]
+}

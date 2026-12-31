@@ -165,6 +165,17 @@
       "navLabel": "English accent test",
       "lastModified": "2026-12-30",
       "canonical": "/english-accent-test/"
+    },
+    {
+      "path": "/searchers-ask-what-accent-they/",
+      "contentKey": "searchers-ask-what-accent-they",
+      "role": "guide",
+      "title": "What Accent Do I Have? A Timing Check and a Self-Report Example",
+      "description": "What is my accent? Learn what a 30-second speech timing check can and cannot measure, then describe your own accent with a worked self-report example.",
+      "index": true,
+      "navLabel": "What accent do I have?",
+      "lastModified": "2026-12-30",
+      "canonical": "/searchers-ask-what-accent-they/"
     }
   ],
   "nav": [
@@ -175,6 +186,10 @@
     {
       "label": "English accent test",
       "href": "/english-accent-test/"
+    },
+    {
+      "label": "What accent do I have?",
+      "href": "/searchers-ask-what-accent-they/"
     }
   ],
   "navGroups": [],
@@ -1233,6 +1248,10 @@
         {
           "label": "English accent test",
           "href": "/english-accent-test/"
+        },
+        {
+          "label": "What accent do I have?",
+          "href": "/searchers-ask-what-accent-they/"
         }
       ]
     },
