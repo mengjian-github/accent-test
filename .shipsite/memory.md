@@ -20,4 +20,5 @@ _(none yet)_
 _(none yet)_
 
 ## Lessons
+- 2027-01-01 · confirm_owner_request_live 对 orq_rgui1941y9（来访统计）连续被 confirm_refused 拒绝，即使 browse 脚本已证明 gtag/dataLayer/_ga/clarity 生效且 GA4/Plausible/Clarity 已回报真实来访；该请求只能随下一次 patch（ownerRequestClaims）或 claim 方式落定，不要再重复 confirm。 — why: 避免后续回合反复调用同一确认接口浪费时间。 (from dijiang:turn_1561d5a35a0449f2832c)
 - 2026-12-29 · Cloudflare browser and design render_draft are unavailable in this workspace (cloud_browser_held); build QA must verify the 1440px one-screen tool loop, 320px phone layout and Play/Pause labels locally in code. — why: Both browse and render_draft failed with owner_browser_unavailable during the design stage, so nothing could be visually rendered then. (from run_0af8cfe6-b48)

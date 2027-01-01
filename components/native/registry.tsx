@@ -11,6 +11,7 @@ import PrivacyPage from "./PrivacyPage";
 import TermsPage from "./TermsPage";
 import EnglishAccentTestPage from "./EnglishAccentTestPage";
 import SearchersAskWhatAccentTheyPage from "./SearchersAskWhatAccentTheyPage";
+import HowDoesAnAccentTestWorkPage from "./HowDoesAnAccentTestWorkPage";
 
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
 // merged per route from each accepted patch; hand edits are overwritten.
@@ -30,5 +31,6 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/terms/": TermsPage,
   "/english-accent-test/": EnglishAccentTestPage,
   "/searchers-ask-what-accent-they/": SearchersAskWhatAccentTheyPage,
+  "/how-does-an-accent-test-work/": HowDoesAnAccentTestWorkPage,
 };
 

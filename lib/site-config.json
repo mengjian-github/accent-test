@@ -176,6 +176,17 @@
       "navLabel": "What accent do I have?",
       "lastModified": "2026-12-30",
       "canonical": "/searchers-ask-what-accent-they/"
+    },
+    {
+      "path": "/how-does-an-accent-test-work/",
+      "contentKey": "how-does-an-accent-test-work",
+      "role": "guide",
+      "title": "How Does an Accent Test Work? What a Browser Timing Check Measures",
+      "description": "How an accent test works: microphone or WAV/MP3 input, on-device signal analysis, and how pace, pauses and stressed-word timing are computed — plus what timing cannot tell you.",
+      "index": true,
+      "navLabel": "How an accent test works",
+      "lastModified": "2026-12-31",
+      "canonical": "/how-does-an-accent-test-work/"
     }
   ],
   "nav": [
@@ -190,6 +201,10 @@
     {
       "label": "What accent do I have?",
       "href": "/searchers-ask-what-accent-they/"
+    },
+    {
+      "label": "How an accent test works",
+      "href": "/how-does-an-accent-test-work/"
     }
   ],
   "navGroups": [],
@@ -1252,6 +1267,10 @@
         {
           "label": "What accent do I have?",
           "href": "/searchers-ask-what-accent-they/"
+        },
+        {
+          "label": "How an accent test works",
+          "href": "/how-does-an-accent-test-work/"
         }
       ]
     },

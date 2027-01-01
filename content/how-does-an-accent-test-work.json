@@ -1,0 +1,182 @@
+{
+  "title": "How Does an Accent Test Work? Timing Measured in Your Browser",
+  "description": "How an accent test works step by step: microphone or WAV/MP3 input, on-device signal analysis, pace, pauses and stressed-word timing, and what timing cannot tell you.",
+  "h1": "How does an accent test work?",
+  "heroText": "An accent test turns one spoken clip into a few timing figures — pace, pause count, total pause time and stressed-word timing — computed entirely in your browser. This page walks through each step and each measured value, then explains what those numbers cannot tell you.",
+  "ctas": [
+    {
+      "label": "Run the 30-second check",
+      "href": "/#tool",
+      "primary": true
+    },
+    {
+      "label": "Read the English accent test guide",
+      "href": "/english-accent-test/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How the check runs, step by step",
+      "body": "Nothing about the procedure is hidden: the same four steps run whether you use the microphone or import a saved clip.",
+      "steps": [
+        {
+          "title": "1. Audio comes in — microphone or a WAV/MP3 file",
+          "body": "Press **Record my speech** to capture up to 30 seconds from your microphone, or choose **Import WAV or MP3 clip** to load a recording you already have. Both paths feed the same analyser, so the measured values are produced the same way."
+        },
+        {
+          "title": "2. The clip is decoded in the browser",
+          "body": "The audio is decoded with the browser's own Web Audio API into a single mono channel of samples. The file is read from your device; no audio leaves the page and nothing is uploaded to a server."
+        },
+        {
+          "title": "3. The signal is measured on the device",
+          "body": "The samples are cut into 20-millisecond frames. For each frame the check computes a loudness value (the root-mean-square level), smooths it lightly, and compares it with a speech threshold set from the clip's own peak — so a quiet recording and a loud one are judged on their own scale."
+        },
+        {
+          "title": "4. Timing figures are calculated from those frames",
+          "body": "Quiet runs become pauses, loud frames become speaking time, and the strongest peaks inside speech become stressed-word landmarks. Pace, pause totals and stress intervals are then calculated and displayed with a **Measured** label."
+        }
+      ]
+    },
+    {
+      "id": "measured-values",
+      "title": "Each measured value and how it is derived",
+      "body": "Every figure on your result comes from the same loudness envelope. The table shows what each one is and the arithmetic behind it.",
+      "table": {
+        "caption": "The four measured values and how the browser calculates them",
+        "columns": ["Measured value", "What it describes", "How it is derived from the audio signal"],
+        "rows": [
+          {
+            "cells": [
+              "Pace (words per minute)",
+              "How quickly you moved through the words while speaking, excluding long pauses.",
+              "Words completed divided by speaking seconds, multiplied by 60. Reading the on-screen passage gives an exact word count; for an imported clip the count is estimated from syllable-like loudness peaks, so pace is approximate there."
+            ]
+          },
+          {
+            "cells": [
+              "Pause count",
+              "How many separate pauses you made inside the clip.",
+              "Counted silent runs of 0.18 seconds or more that sit between the first and last voiced frame. Leading and trailing silence before you start and after you stop is ignored."
+            ]
+          },
+          {
+            "cells": [
+              "Total pause time",
+              "How much of the clip was silence between phrases.",
+              "The sum of all counted pause runs, reported in seconds. It is separate from pace because quick phrases with long silences and slow steady speech can share the same average."
+            ]
+          },
+          {
+            "cells": [
+              "Stressed-word timing",
+              "How your strongest syllables are spaced through the clip.",
+              "Local peaks of the smoothed loudness envelope that reach at least 55% of your average speech level and are at least 0.15 seconds apart become landmarks; the check reports how many there are, the mean gap between them and how regular those gaps are."
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "why-timing-first",
+      "title": "Why timing is measured first — and what it cannot tell you",
+      "body": "Timing is the part of speech a simple, private, on-device analyser can measure honestly. Loudness rises and falls with syllables and pauses, so pace and pause values can be computed from the envelope alone, in a fraction of a second, with no speech model and no upload. They are also repeatable: read the same passage twice and the numbers should be close.",
+      "items": [
+        {
+          "title": "It cannot tell you about vowel quality",
+          "body": "Whether your vowel in a word like *ship* sits closer to *sheep* depends on the sound's frequency shape, not its loudness. A timing figure never identifies which vowel you produced; that judgment needs listening, and the site keeps it as a **Self-reported** note."
+        },
+        {
+          "title": "It cannot tell you about rhoticity",
+          "body": "Whether an r-sound is audible after a vowel (in words like *warm* or *paper*) is a consonantal detail the envelope does not resolve. Timing can show where a stressed syllable falls; it cannot show whether that syllable ends in an r."
+        },
+        {
+          "title": "It cannot tell you your word-stress variants",
+          "body": "The stressed-word landmarks mark loudness peaks, not dictionary stress. A peak might land on a stressed syllable, or on emphasis you added in a phrase. Which syllable of a word you stressed is a listening question."
+        },
+        {
+          "title": "It can never tell you origin or nationality",
+          "body": "No timing number, and no single pronunciation feature, maps to a country. Accent varies within every country and across every speaker, and the same rhythm can come from anywhere. The check reports delivery figures; it never guesses where you are from or calls you native or non-native."
+        }
+      ]
+    },
+    {
+      "id": "worked-reading",
+      "title": "A worked reading of one result",
+      "body": "Here is one illustrative result so you can compare your own numbers against something concrete. It is a worked example, not a recording of your voice; the tool shows your own measured figures when you run it.\n\nThe reader finished the passage in about 24 seconds of speech. The check reported **118 words per minute**, **6 pauses** and **4.8 seconds** of total pause time, with stressed landmarks spread fairly evenly through the phrases. Reading the table left to right, you can see how each figure follows from the one before it.",
+      "table": {
+        "caption": "One illustrative result and what each figure means",
+        "columns": ["Measured value", "Example result", "How to read it against your own"],
+        "rows": [
+          {
+            "cells": ["Pace", "118 words per minute", "A calm conversational reading pace. Slower than about 100 or faster than about 150 is worth noting as delivery style, not as an accent."]
+          },
+          {
+            "cells": ["Pause count", "6 pauses", "Roughly one pause per long sentence. Fewer pauses means longer phrasing; many more suggests hesitation or emphasis."]
+          },
+          {
+            "cells": ["Total pause time", "4.8 seconds", "About one fifth of the clip was silence between phrases. Compare it with your pause count: many pauses but short total time means brief breaks."]
+          },
+          {
+            "cells": ["Stressed-word timing", "Closely grouped landmarks across phrases", "Even spacing suggests steady rhythm. Wide gaps between landmarks point to long unstressed stretches."]
+          }
+        ]
+      },
+      "items": [
+        {
+          "title": "What this result proves about the clip",
+          "body": "It supports statements about delivery: how fast you read, how often you paused and how evenly your stressed words fell. It does not prove a country, a first language or a particular vowel sound. The full worked example with listening notes is on the [what accent do I have? page](/searchers-ask-what-accent-they/)."
+        },
+        {
+          "title": "A mismatch worth noting",
+          "body": "If your pace is fast but the total pause time is high, both can be true: quick phrases and long silences average out. Write both down instead of choosing whichever number sounds more like an accent."
+        }
+      ]
+    },
+    {
+      "id": "labels-and-notes",
+      "title": "Measured vs Self-reported — and how to add listening notes",
+      "body": "The result keeps two kinds of claim apart on purpose.",
+      "items": [
+        {
+          "title": "Measured",
+          "body": "Any figure the browser computed from the audio signal — pace, pause count, total pause time and stressed-word timing. These are reproducible from the same clip and carry no claim about pronunciation."
+        },
+        {
+          "title": "Self-reported",
+          "body": "Anything you judged by listening — vowel quality, rhoticity and word stress. These notes are yours, written in your own words, and the tool never fills them in for you."
+        },
+        {
+          "title": "How to add listening notes",
+          "body": "Play the clip back inside the tool and note three things on the editable example: which vowel pairs sound clearly different (for example *ship*/*sheep*), whether an r is audible after vowels in words you chose, and which syllable stands out in one or two long words. Keep the measured numbers beside these notes, then read the plain-language sentence the tool builds from them."
+        },
+        {
+          "title": "Next steps",
+          "body": "Run the [30-second speech check](/#tool) on the home page, keep the [English accent test guide](/english-accent-test/) open for a repeatable procedure, and compare your notes with the [worked example](/searchers-ask-what-accent-they/) once you have your own result."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is my recording uploaded anywhere?",
+      "answer": "No. The clip is decoded and analysed in your browser with the Web Audio API, and the measured figures are calculated on your device. Nothing is sent to a server."
+    },
+    {
+      "question": "Can an accent test tell me where I am from?",
+      "answer": "No. Timing figures describe how you delivered a clip — pace, pauses and stressed-word timing. They never identify origin or nationality, and no single pronunciation feature maps to a country."
+    },
+    {
+      "question": "Why does pace differ between the passage and an imported clip?",
+      "answer": "When you read the passage on screen, the word count is exact. For an imported WAV or MP3 file, the check estimates the word count from syllable-like loudness peaks, so the pace figure is approximate."
+    },
+    {
+      "question": "What counts as a pause?",
+      "answer": "A stretch of silence of at least 0.18 seconds between your first and last spoken sound. Silence before you start and after you stop is not counted."
+    },
+    {
+      "question": "Is a slower pace a sign of a stronger accent?",
+      "answer": "No. Pace reflects delivery — reading speed, comfort and how you phrase the passage. It is not a measure of accent strength or of how clear you sound."
+    }
+  ]
+}
