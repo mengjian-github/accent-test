@@ -16,6 +16,11 @@
   --at-radius: 12px;
   --at-font-text: "DM Sans", system-ui, sans-serif;
   --at-font-display: "Newsreader", Georgia, serif;
+  /* Compact shared rhythm (item 2): the kit's section/group spacing,
+     tightened for this site's copy volume. */
+  --ss-section: clamp(2.25rem, 1.9rem + 1.2vw, 3.25rem);
+  --ss-group: var(--space-s-m);
+  --ss-related: var(--space-2xs-xs);
 }
 
 html {
@@ -121,7 +126,7 @@ main { flex: 1; }
 .site-footer {
   background: var(--at-deep);
   border-top: 1px solid var(--at-secondary);
-  margin-top: 64px;
+  margin-top: 32px;
 }
 .site-footer-inner {
   max-width: 1200px;
@@ -179,8 +184,27 @@ main { flex: 1; }
   border-radius: var(--at-radius-lg);
   padding: 24px;
   display: grid;
-  grid-template-columns: minmax(0, 1.5fr) minmax(260px, 1fr);
-  gap: 24px;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 18px;
+}
+/* Controls lead (item 1): the record and import inputs sit above the
+   reading passage, so the tool opens on its inputs and start action. */
+.at-controls {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.at-controls > .at-btn-primary { flex: 1 1 240px; width: auto; }
+.at-controls > .at-import { flex: 1 1 260px; }
+@media (max-width: 760px) {
+  .at-controls { flex-direction: column; }
+}
+/* Item 2: tighten the page's vertical rhythm site-wide (shared spacing
+   tokens, kit scale order kept) so the home reads in fewer screens. */
+:root {
+  --ss-section: var(--space-l-xl);
+  --ss-group: var(--space-s-m);
 }
 .at-passage {
   background: var(--at-deep);
@@ -201,11 +225,6 @@ main { flex: 1; }
   max-width: 62ch;
 }
 
-.at-controls {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
 .at-btn-primary {
   display: inline-flex;
   align-items: center;
@@ -273,9 +292,6 @@ main { flex: 1; }
   font-size: 0.95rem;
   color: var(--at-muted);
 }
-.at-workbench-inner { grid-template-rows: auto auto; align-content: start; }
-.at-status { align-self: end; }
-
 .at-error {
   grid-column: 1 / -1;
   margin: -8px 0 0;

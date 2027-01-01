@@ -307,11 +307,6 @@ export default function RhythmCheckTool({ t }: { t: UiStrings }) {
   return (
     <section id="tool" data-tool data-state={state} data-capability="speech-rhythm-check" data-operation="measure" aria-label={t.toolHeading} className="at-workbench">
       <div className="at-workbench-inner">
-        <div className="at-passage">
-          <h2 className="at-passage-title">{t.passageLabel}</h2>
-          <p className="at-passage-text" data-passage>{PASSAGE}</p>
-        </div>
-
         <div className="at-controls">
           <button
             type="button"
@@ -344,9 +339,16 @@ export default function RhythmCheckTool({ t }: { t: UiStrings }) {
           </div>
         </div>
 
-        <div className="at-status" role="status" aria-live="polite" data-status={state}>
-          {statusLine}
+        <div className="at-passage">
+          <h2 className="at-passage-title">{t.passageLabel}</h2>
+          <p className="at-passage-text" data-passage>{PASSAGE}</p>
         </div>
+
+        {state !== "idle" && (
+          <div className="at-status" role="status" aria-live="polite" data-status={state}>
+            {statusLine}
+          </div>
+        )}
 
         {state === "error" && (
           <p className="at-error" role="alert">{error}</p>
