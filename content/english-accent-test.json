@@ -2,11 +2,11 @@
   "title": "English Accent Test: Check Your Speech in 30 Seconds",
   "description": "See what an English accent test measures — pace, pauses and stressed-word timing — and check your own speech in 30 seconds with browser-only measurements.",
   "h1": "English Accent Test: Check Your Accent Features in 30 Seconds",
-  "heroText": "An English accent test checks features of how you speak English. In 30 seconds, a signal-based test can measure pace (words per minute), pause count, total pause time and stressed-word timing — exactly the figures this site's browser tool reports. It describes patterns in a speech clip; it cannot tell where you are from, and it does not assign a country, origin or native score. Start with the [30-second tool](/), then use the steps below to collect a clean clip and interpret it carefully.",
+  "heroText": "An English accent test checks features of how you speak English. In 30 seconds, a signal-based test can measure pace (words per minute), pause count, total pause time and stressed-word timing — exactly the figures this site's browser tool reports. It describes patterns in a speech clip; it cannot tell where you are from, and it does not assign a country, origin or native score. Start with the [30-second tool](/#tool), then use the steps below to collect a clean clip and interpret it carefully.",
   "ctas": [
     {
       "label": "Run the 30-second check",
-      "href": "/",
+      "href": "/#tool",
       "primary": true
     },
     {
@@ -22,7 +22,7 @@
     {
       "id": "thirty-second-steps",
       "title": "Run the check step by step",
-      "body": "The most useful English accent test attempt is a clean, unforced sample of your ordinary speech, not a performance of the accent you think you have. Open the [working tool on the home page](/) to complete the task there; this guide explains what to do around its controls and how to read the result.\n\nBefore you begin, choose a reasonably quiet room and turn off nearby sources of steady noise, such as a fan or music. Keep the microphone at one consistent distance. A laptop or phone resting on a table can pick up handling noise, so leave the device still while you read.",
+      "body": "The most useful English accent test attempt is a clean, unforced sample of your ordinary speech, not a performance of the accent you think you have. Open the [working tool on the home page](/#tool) to complete the task there; this guide explains what to do around its controls and how to read the result.\n\nBefore you begin, choose a reasonably quiet room and turn off nearby sources of steady noise, such as a fan or music. Keep the microphone at one consistent distance. A laptop or phone resting on a table can pick up handling noise, so leave the device still while you read.",
       "items": [
         {
           "title": "1. Record with the microphone or import a file",

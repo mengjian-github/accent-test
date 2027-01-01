@@ -14,6 +14,7 @@ _(none yet)_
 _(none yet)_
 
 ## Product decisions
+- 2027-01-01 · Owner request orq_rgui1941y9 (conversion step 1 "Visits") is verified live on production: GA4 G-DE22BJPQN5, GTM GTM-P5342MQK, Clarity 100wufkwszi and Plausible load on every page, window.dataLayer/gtag/clarity live, GA4  — why: Owner confirmed live analytics and QA-reported counts; no confirm tool is available in this run so the claim is recorded here for the next patch's ownerRequestClaims. (from run_b5c52548-ee9)
 - 2026-12-29 · Build speech-rhythm-check per tool_specs selectors: [data-tool] data-state runs idle→recording (primary toggles to Stop recording)→working→success or error, [data-tool-output] visible on success, [data-action=playback] t — why: Acceptance case platform-wav-measured expects success and Measured labels on Shipsite's 4s test music; strict speech-only gating or switching data-state away from success on playback would fail QA. (from run_0af8cfe6-b48)
 
 ## Open issues
