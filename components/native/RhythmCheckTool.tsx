@@ -5,9 +5,9 @@ import type { UiStrings } from "@/lib/ui-strings";
 
 import { siteEvent } from "@/lib/site-events";
 
-/** The read-aloud passage (same wording for every reading, per the plan). */
+/** The read-aloud passage (same wording for every reading, per the plan): short enough that the tool and its controls stay in the first screen. */
 const PASSAGE =
-  "Maya packed three notebooks and a warm coat before the early train. At the station, she checked the departure board twice, bought a paper cup of coffee, and found a quiet window seat. Outside, the rain moved steadily across the fields while the carriage filled with soft conversation and the smell of toast.";
+  "Maya packed three notebooks and a warm coat before the early train. At the station she checked the departure board twice and found a quiet window seat. Outside, rain moved across the fields.";
 const PASSAGE_WORDS = PASSAGE.split(/\s+/).filter(Boolean).length;
 const MAX_RECORD_SECONDS = 30;
 const FRAME_SECONDS = 0.02; // analysis hop
@@ -324,7 +324,6 @@ export default function RhythmCheckTool({ t }: { t: UiStrings }) {
           </button>
 
           <div className="at-import">
-            <span className="at-import-label">{t.importLabel}</span>
             <label className="at-filezone" htmlFor="clip-file">
               <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" className="at-filezone-icon">
                 <path d="M12 3v12m0 0 4-4m-4 4-4-4" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
