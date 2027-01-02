@@ -46,6 +46,58 @@ function replaceIds(value: unknown, aliases: ReadonlyMap<string, string>): unkno
   ]));
 }
 
+/** The fields a caller may set on a helper-built node; every value is sourced
+ * from the page's own content, never invented here. */
+type CommonFields = { url: string; name: string; description?: string; image?: string; [key: string]: unknown };
+
+/** An FAQPage node: the questions are the page's own rendered Q&A pairs. */
+export function faqPageNode(fields: CommonFields & { questions: ReadonlyArray<{ question: string; answer: string }> }): JsonLdNode {
+  return {
+    "@type": "FAQPage",
+    url: fields.url,
+    name: fields.name,
+    ...(fields.description ? { description: fields.description } : {}),
+    ...(fields.image ? { image: fields.image } : {}),
+    mainEntity: fields.questions.map((entry) => ({
+      "@type": "Question",
+      name: entry.question,
+      acceptedAnswer: { "@type": "Answer", text: entry.answer },
+    })),
+  };
+}
+
+/** A WebApplication node for a browser-only tool (no download, no install). */
+export function webApplicationNode(fields: CommonFields & { applicationCategory?: string; browserRequirements?: string; offersFree?: boolean }): JsonLdNode {
+  return {
+    "@type": "WebApplication",
+    url: fields.url,
+    name: fields.name,
+    ...(fields.description ? { description: fields.description } : {}),
+    ...(fields.image ? { image: fields.image } : {}),
+    applicationCategory: fields.applicationCategory ?? "UtilitiesApplication",
+    browserRequirements: fields.browserRequirements ?? "Requires JavaScript",
+    operatingSystem: "Any",
+    ...(fields.offersFree === false ? {} : { offers: { "@type": "Offer", price: "0", priceCurrency: "USD" } }),
+  };
+}
+
+/** An Article node for a guide; dates come from the page when it states them. */
+export function articleNode(fields: CommonFields & { datePublished?: string; dateModified?: string; authorName?: string; authorUrl?: string }): JsonLdNode {
+  return {
+    "@type": "Article",
+    url: fields.url,
+    name: fields.name,
+    headline: fields.name,
+    ...(fields.description ? { description: fields.description } : {}),
+    ...(fields.image ? { image: fields.image } : {}),
+    ...(fields.datePublished ? { datePublished: fields.datePublished } : {}),
+    ...(fields.dateModified ? { dateModified: fields.dateModified } : {}),
+    ...(fields.authorName
+      ? { author: { "@type": "Organization", name: fields.authorName, ...(fields.authorUrl ? { url: fields.authorUrl } : {}) } }
+      : {}),
+  };
+}
+
 /**
  * The page's one graph. `own` is the page's schema (any shape); `site` are the
  * renderer's nodes, in the order they fill gaps. Null when there is nothing.

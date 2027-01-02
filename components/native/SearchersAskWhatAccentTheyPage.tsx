@@ -2,6 +2,8 @@ import { Section, Cards, Faq, inline } from "@/components/Layout";
 import SiteChrome from "@/components/site/SiteChrome";
 import AccentWorkedExample from "./AccentWorkedExample";
 import content from "@/content/searchers-ask-what-accent-they.json";
+import siteConfig from "@/lib/site-config.json";
+import { faqPageNode, mergeJsonLdGraph } from "@/lib/json-ld-graph";
 
 type ItemData = { title?: string; body?: string };
 type TableData = { caption?: string; columns: string[]; rows: { cells: string[] }[] };
@@ -64,8 +66,25 @@ export default function SearchersAskWhatAccentTheyPage() {
     answer: item.answer,
   }));
 
+  const faqGraph = faqItems.length
+    ? mergeJsonLdGraph(
+        faqPageNode({
+          url: `https://${siteConfig.domain}/searchers-ask-what-accent-they/`,
+          name: content.title,
+          description: content.description,
+          questions: faqItems.map((item) => ({ question: item.question, answer: item.answer })),
+        }),
+      )
+    : null;
+
   return (
     <SiteChrome>
+      {faqGraph ? (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqGraph) }}
+        />
+      ) : null}
       <div className="doc-head">
         <h1>{content.h1}</h1>
         {content.heroText ? <p className="doc-lede">{inline(content.heroText)}</p> : null}
