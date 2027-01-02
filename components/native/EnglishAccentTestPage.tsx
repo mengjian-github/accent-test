@@ -1,5 +1,7 @@
 import { Section, Cards, Faq, inline } from "@/components/Layout";
 import SiteChrome from "@/components/site/SiteChrome";
+import { articleNode } from "@/lib/json-ld-graph";
+import { absoluteSiteUrl } from "@/lib/site-config";
 import content from "@/content/english-accent-test.json";
 
 type ItemData = { title?: string; body?: string };
@@ -29,8 +31,18 @@ export default function EnglishAccentTestPage() {
     answer: item.answer,
   }));
 
+  const articleJsonLd = articleNode({
+    url: absoluteSiteUrl("/english-accent-test/"),
+    name: content.title,
+    description: content.description,
+  });
+
   return (
     <SiteChrome>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd) }}
+      />
       <div className="doc-head">
         <h1>{content.h1}</h1>
         {content.heroText ? <p className="doc-lede">{inline(content.heroText)}</p> : null}
