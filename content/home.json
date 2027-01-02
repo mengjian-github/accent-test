@@ -379,10 +379,10 @@
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "SoftwareApplication",
+        "@type": "WebApplication",
         "name": "Accent Test",
         "url": "https://accenttest.net/",
-        "applicationCategory": "WebApplication",
+        "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Web browser",
         "isAccessibleForFree": true,
         "description": "Free 30-second English accent self-check that measures speech pace, pause count and time, and stressed-word timing locally in the browser without inferring origin.",
